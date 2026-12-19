@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:04:30",
+  "updated_at": "2026-12-20 04:04:32",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Memeriksa error, rasio 9:16, dan durasi audio-video...",
+  "state": "qa_fail",
+  "message": "File video hilang atau terlalu kecil (<100 KB).",
   "extra": {}
 }
