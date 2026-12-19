@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:25:44",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Kenapa Bandung Dijuluki 'Paris‑nya Indonesia'? #Shorts (`2026-12-20_042202`)",
-  "extra": {
-    "job_id": "2026-12-20_042202"
-  }
+  "updated_at": "2026-12-20 04:40:47",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Mencari topik viral yang belum pernah dibuat...",
+  "extra": {}
 }
