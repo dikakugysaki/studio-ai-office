@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:12:48",
+  "updated_at": "2026-12-20 04:12:51",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "File video hilang atau terlalu kecil (<100 KB).",
+  "state": "error",
+  "message": "Kiki QA menolak video setelah 2x retry (Kenapa Kota Surabaya Dipanggil 'Pintu Gerbang Jawa'?).",
   "extra": {}
 }
