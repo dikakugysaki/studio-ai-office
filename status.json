@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 06:05:16",
+  "updated_at": "2026-12-20 06:05:21",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Durasi melenceng: video=33.0s vs audio=49.5s.; Frame 2.0s terlalu datar/polos (stddev=0.0, mean=22.3).; Terdeteksi PMREMGenerator (dilarang di skill v6.1).; Terdeteksi CylinderGeometry (hindari limb 3D plastik).",
+  "state": "error",
+  "message": "Kiki QA menolak video setelah 2x retry (Asal‑Usul Nama Kota Medan: Dari 'Merdang' ke Medan).",
   "extra": {}
 }
