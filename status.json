@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:51:33",
+  "updated_at": "2026-12-20 04:51:37",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v6.1...",
+  "state": "qa_fail",
+  "message": "Durasi melenceng: video=48.1s vs audio=54.1s.; Terdeteksi PMREMGenerator (dilarang di skill v6.1).; Terdeteksi CylinderGeometry (hindari limb 3D plastik).",
   "extra": {}
 }
