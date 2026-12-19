@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:47:39",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-20 04:48:12",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Menulis naskah untuk: Kenapa Kota Malang Dipanggil 'Malang' Pa",
+  "message": "Membuat voiceover Gemini TTS & analisis jeda...",
   "extra": {}
 }
