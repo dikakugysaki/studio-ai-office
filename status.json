@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:12:51",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Kiki QA menolak video setelah 2x retry (Kenapa Kota Surabaya Dipanggil 'Pintu Gerbang Jawa'?).",
+  "updated_at": "2026-12-20 04:15:27",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Mencari topik viral yang belum pernah dibuat...",
   "extra": {}
 }
