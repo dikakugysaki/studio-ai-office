@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:43:26",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "error",
-  "message": "Render gagal: ffmpeg gagal mux video:  / 63. 24.100\n  libavformat    63. 16.100 / 63. 16.100\n  libavdevice    63.  5.100 / 63.  5.100\n  libavfilter    12.  8.100 / 12.  8.100\n  libswscale     10.  5.100 / 10.  5.100\n  libswresample   7.  6.100 /  7.  6.100\nUnrecognized option 'vsync'.\nError splitting the argument list: Option not found\n",
+  "updated_at": "2026-12-20 04:47:33",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Mencari topik viral yang belum pernah dibuat...",
   "extra": {}
 }
