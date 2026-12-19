@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 04:25:19",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Memeriksa error, rasio 9:16, dan durasi audio-video...",
-  "extra": {}
+  "updated_at": "2026-12-20 04:25:44",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
+  "state": "done",
+  "message": "Menunggu review Telegram: Kenapa Bandung Dijuluki 'Paris‑nya Indonesia'? #Shorts (`2026-12-20_042202`)",
+  "extra": {
+    "job_id": "2026-12-20_042202"
+  }
 }
