@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:16:56",
+  "updated_at": "2026-12-20 04:16:58",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "File video hilang atau terlalu kecil (<100 KB).",
+  "state": "error",
+  "message": "Kiki QA menolak video setelah 2x retry (Asal‑Usul Nama Semarang: Dari 'Se‑Marang' yang Misterius!).",
   "extra": {}
 }
