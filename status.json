@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:16:58",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Kiki QA menolak video setelah 2x retry (Asal‑Usul Nama Semarang: Dari 'Se‑Marang' yang Misterius!).",
+  "updated_at": "2026-12-20 04:18:24",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Mencari topik viral yang belum pernah dibuat...",
   "extra": {}
 }
