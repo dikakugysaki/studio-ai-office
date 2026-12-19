@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 04:40:47",
-  "active_agent": 1,
-  "agent_name": "Raka Riset",
+  "updated_at": "2026-12-20 04:40:57",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Mencari topik viral yang belum pernah dibuat...",
+  "message": "Membuat voiceover Gemini TTS & analisis jeda...",
   "extra": {}
 }
