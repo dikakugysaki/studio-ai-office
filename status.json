@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 08:24:13",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Kiki QA menolak video setelah 2x retry (Asal Usul Nama Kota Bengkulu: Hubungan Rempah yang Mengubah Sejarah).",
+  "updated_at": "2026-12-20 08:26:50",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Mencari topik viral yang belum pernah dibuat...",
   "extra": {}
 }
