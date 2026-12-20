@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 05:18:38",
+  "updated_at": "2026-12-21 05:18:47",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v6.1...",
+  "state": "qa_fail",
+  "message": "[Skill v8] Kamera 2nd-order spring camTgtVel hilang.; [Skill v8] Array LIP_ENV 20Hz RMS lip-sync hilang.; [Skill v8] Kontrak render __setSimTime(t) hilang.; [Naskah] Jumlah beat harus 6 (sekarang 7).",
   "extra": {}
 }
