@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 16:14:44",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "[Naskah] Jumlah beat harus 6 (sekarang 2).; [Naskah] Total 42 kata, target 115-135.; [Naskah] Hook beat 1 terlalu panjang (maks 14-16 kata).; [Naskah] Beat 6 harus ditutup dengan pertanyaan/tantangan ke penonton.",
+  "updated_at": "2026-12-20 16:15:15",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover per beat & menghitung timing...",
   "extra": {}
 }
