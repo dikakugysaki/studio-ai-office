@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 18:37:47",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
-  "state": "working",
-  "message": "Menulis naskah untuk: Kenapa Bumi Datar? Ilmu Buktinya Beda Da",
+  "updated_at": "2026-12-20 18:38:25",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: name 'pre_qa_script_gate' is not defined",
   "extra": {}
 }
