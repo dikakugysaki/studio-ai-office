@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 17:35:51",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
-  "state": "working",
-  "message": "Menulis naskah untuk: Kenapa Kita Selalu Ikut Tren Meski Tidak",
+  "updated_at": "2026-12-20 17:36:30",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: name 'pre_qa_script_gate' is not defined",
   "extra": {}
 }
