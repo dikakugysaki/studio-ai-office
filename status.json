@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 12:29:31",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Mitos Benda Dingin Membunuh Sel Otak? Ini Buktinya #Shorts (`2026-12-20_121646`)",
-  "extra": {
-    "job_id": "2026-12-20_121646"
-  }
+  "updated_at": "2026-12-20 13:30:53",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
