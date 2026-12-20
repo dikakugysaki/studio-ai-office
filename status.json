@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 18:38:25",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "error",
-  "message": "Pipeline error: name 'pre_qa_script_gate' is not defined",
+  "updated_at": "2026-12-20 18:58:13",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
   "extra": {}
 }
