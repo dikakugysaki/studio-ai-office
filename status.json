@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 22:51:11",
+  "updated_at": "2026-12-20 22:57:53",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Merender frame 120/742 (16%)...",
+  "state": "error",
+  "message": "Render gagal: Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
   "extra": {}
 }
