@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 15:07:28",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Apakah Trotoar Stasiun Cikini Bantu atau Hambat Komuter? #Shorts (`2026-12-20_145254`)",
-  "extra": {
-    "job_id": "2026-12-20_145254"
-  }
+  "updated_at": "2026-12-20 16:08:45",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
