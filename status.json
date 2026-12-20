@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 17:29:42",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-20 17:32:05",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Menyusun animasi bertahap (Latar -> Karakter -> Kamera)...",
+  "message": "Merender frame 120/699 (17%)...",
   "extra": {}
 }
