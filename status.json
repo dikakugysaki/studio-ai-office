@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 22:30:00",
+  "updated_at": "2026-12-20 22:30:08",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v6.1...",
+  "state": "qa_fail",
+  "message": "Animasi tampak beku/statis antar-frame (diff_mean=0.04).; [Skill v8] Kamera 2nd-order spring camPosVel hilang.; [Naskah] Jumlah beat harus 6 (sekarang 3).; [Naskah] Total 50 kata, target 115-135.",
   "extra": {}
 }
