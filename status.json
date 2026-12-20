@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 16:24:10",
+  "updated_at": "2026-12-20 16:25:54",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender frame 480/589 (81%)...",
+  "message": "Merender frame 589/589 (100%)...",
   "extra": {}
 }
