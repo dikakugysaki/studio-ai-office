@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 11:16:43",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Efek Halo: Penampilan Mengubah Penilaian Moral dalam Detik #Shorts (`2026-12-20_110422`)",
-  "extra": {
-    "job_id": "2026-12-20_110422"
-  }
+  "updated_at": "2026-12-20 12:16:47",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
