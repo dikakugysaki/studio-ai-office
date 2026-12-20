@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 23:45:40",
+  "updated_at": "2026-12-20 23:45:54",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Merender frame-by-frame 12fps (anti patah-patah)...",
+  "state": "error",
+  "message": "Render gagal: Page.evaluate: ReferenceError: dt is not defined\n    at updateWorld (file:///C:/data/animasi/jobs/2026-12-20_234302/animation.html:402:89)\n    at window.__setSimTime (file:///C:/data/animasi/jobs/2026-12-20_234302/animation.html:446:9)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:15)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
   "extra": {}
 }
