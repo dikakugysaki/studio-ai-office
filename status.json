@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 16:27:22",
+  "updated_at": "2026-12-20 16:28:13",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Kenapa Bromo Disebut Kota Api? #Shorts (`2026-12-20_160844`)",
+  "extra": {
+    "job_id": "2026-12-20_160844"
+  }
 }
