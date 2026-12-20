@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 12:28:54",
+  "updated_at": "2026-12-20 12:29:31",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Mitos Benda Dingin Membunuh Sel Otak? Ini Buktinya #Shorts (`2026-12-20_121646`)",
+  "extra": {
+    "job_id": "2026-12-20_121646"
+  }
 }
