@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 11:16:04",
+  "updated_at": "2026-12-20 11:16:43",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Efek Halo: Penampilan Mengubah Penilaian Moral dalam Detik #Shorts (`2026-12-20_110422`)",
+  "extra": {
+    "job_id": "2026-12-20_110422"
+  }
 }
