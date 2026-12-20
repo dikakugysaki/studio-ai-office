@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 08:31:06",
+  "updated_at": "2026-12-20 08:31:41",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Asal Usul Nama Semarang: Bukan dari Tokoh Semar #Shorts (`2026-12-20_082649`)",
+  "extra": {
+    "job_id": "2026-12-20_082649"
+  }
 }
