@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 20:53:25",
+  "updated_at": "2026-12-20 20:53:36",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v6.1...",
+  "state": "qa_fail",
+  "message": "[Skill v8] Kamera 2nd-order spring camPosVel hilang.; [Skill v8] Kamera 2nd-order spring camTgtVel hilang.",
   "extra": {}
 }
