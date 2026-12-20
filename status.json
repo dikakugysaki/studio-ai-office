@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 02:22:51",
+  "updated_at": "2026-12-21 02:22:54",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Frame 50.2s terlalu datar/polos (stddev=0.0, mean=0.0).; [Skill v8] Kamera 2nd-order spring camPosVel hilang.; [Skill v8] Kamera 2nd-order spring camTgtVel hilang.; [Skill v8] Array LIP_ENV 20Hz RMS lip-sync hilang.",
+  "state": "error",
+  "message": "Kiki QA menolak video setelah 2x retry (Otak manusia hanya pakai 10%? Faktanya jauh berbeda!).",
   "extra": {}
 }
