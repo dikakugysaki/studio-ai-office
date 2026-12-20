@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-21 06:26:08",
+  "updated_at": "2026-12-21 06:26:43",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Selisih Rp100, Otak Menilainya Beda? Psikologi di Balik Harga 9.900 #Shorts (`2026-12-21_050923`)",
+  "extra": {
+    "job_id": "2026-12-21_050923"
+  }
 }
