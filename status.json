@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 10:22:46",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Mitos vs Fakta: Borobudur Pernah Jadi Arena Perang? #Shorts (`2026-12-20_091833`)",
-  "extra": {
-    "job_id": "2026-12-20_091833"
-  }
+  "updated_at": "2026-12-20 11:04:23",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
