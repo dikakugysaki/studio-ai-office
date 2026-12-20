@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20 22:57:53",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "error",
-  "message": "Render gagal: Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+  "updated_at": "2026-12-20 23:43:03",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
   "extra": {}
 }
