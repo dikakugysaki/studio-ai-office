@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-20 08:31:41",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Asal Usul Nama Semarang: Bukan dari Tokoh Semar #Shorts (`2026-12-20_082649`)",
-  "extra": {
-    "job_id": "2026-12-20_082649"
-  }
+  "updated_at": "2026-12-20 09:18:34",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
