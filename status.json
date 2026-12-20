@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-20 15:06:53",
+  "updated_at": "2026-12-20 15:07:28",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Apakah Trotoar Stasiun Cikini Bantu atau Hambat Komuter? #Shorts (`2026-12-20_145254`)",
+  "extra": {
+    "job_id": "2026-12-20_145254"
+  }
 }
