@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-22 01:44:47",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Kenapa Lapis Legit Punya Banyak Lapisan? Asal Usul Masa Kolonial #Shorts (`2026-12-22_013729`)",
-  "extra": {
-    "job_id": "2026-12-22_013729"
-  }
+  "updated_at": "2026-12-22 02:45:11",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
