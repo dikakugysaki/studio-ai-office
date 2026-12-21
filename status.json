@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 16:37:40",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Frame 10.5s terlalu datar/polos (stddev=11.9, mean=0.8).; Frame 25.1s terlalu datar/polos (stddev=11.9, mean=0.8).; Frame 39.8s terlalu datar/polos (stddev=11.9, mean=0.8).; Animasi tampak beku/statis antar-frame (diff_mean=0.94).",
+  "updated_at": "2026-12-21 16:38:07",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover per beat & menghitung timing...",
   "extra": {}
 }
