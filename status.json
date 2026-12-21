@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-22 03:46:34",
+  "updated_at": "2026-12-22 03:47:18",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Mitos Sate Padang: Kenapa Nama Ini Lebih Dikenal di Luar Sumatera Barat? #Shorts (`2026-12-22_034046`)",
+  "extra": {
+    "job_id": "2026-12-22_034046"
+  }
 }
