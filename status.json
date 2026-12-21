@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 20:39:01",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "error",
-  "message": "Render gagal: Frame awal hitam/kosong (stddev=0.00) -> abort cepat sebelum render penuh.",
+  "updated_at": "2026-12-21 20:44:13",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
   "extra": {}
 }
