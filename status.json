@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-22 03:47:18",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Mitos Sate Padang: Kenapa Nama Ini Lebih Dikenal di Luar Sumatera Barat? #Shorts (`2026-12-22_034046`)",
-  "extra": {
-    "job_id": "2026-12-22_034046"
-  }
+  "updated_at": "2026-12-22 04:47:42",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "working",
+  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
+  "extra": {}
 }
