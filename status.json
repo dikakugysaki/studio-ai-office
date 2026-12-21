@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 16:49:25",
+  "updated_at": "2026-12-21 16:49:28",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "[Naskah] Hook beat 1 terlalu panjang (maks 14-16 kata).",
+  "state": "error",
+  "message": "Kiki QA menolak video setelah 2x retry (Apakah Bali Dulu Memiliki Nama Lain? Fakta yang Mengejutkan).",
   "extra": {}
 }
