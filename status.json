@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-21 09:10:33",
+  "updated_at": "2026-12-21 09:11:27",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Pulau Sekecil Ini Ternyata Berstatus Desa #Shorts (`2026-12-21_074232`)",
+  "extra": {
+    "job_id": "2026-12-21_074232"
+  }
 }
