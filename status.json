@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22 01:06:29",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Kiki QA menolak video setelah 2x retry (Buku Ratusan Tahun Ini Belum Ada yang Bisa Membacanya).",
+  "updated_at": "2026-12-22 01:11:33",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
   "extra": {}
 }
