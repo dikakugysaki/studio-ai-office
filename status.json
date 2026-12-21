@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-21 18:08:51",
+  "updated_at": "2026-12-21 18:09:54",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Majapahit Cuma di Jawa? Ini Luas Wilayahnya Menurut Catatan Kuno #Shorts (`2026-12-21_165432`)",
+  "extra": {
+    "job_id": "2026-12-21_165432"
+  }
 }
