@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-21 09:11:27",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Pulau Sekecil Ini Ternyata Berstatus Desa #Shorts (`2026-12-21_074232`)",
-  "extra": {
-    "job_id": "2026-12-21_074232"
-  }
+  "updated_at": "2026-12-21 10:11:52",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "Riset sub-niche, tren Indonesia & ide viral YouTube...",
+  "extra": {}
 }
