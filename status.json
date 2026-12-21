@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-22 01:43:27",
+  "updated_at": "2026-12-22 01:44:47",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Membuat thumbnail HD & metadata SEO YouTube...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Kenapa Lapis Legit Punya Banyak Lapisan? Asal Usul Masa Kolonial #Shorts (`2026-12-22_013729`)",
+  "extra": {
+    "job_id": "2026-12-22_013729"
+  }
 }
