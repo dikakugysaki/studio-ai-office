@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22 03:08:04",
+  "updated_at": "2026-12-22 03:08:10",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Merender frame-by-frame 12fps (anti patah-patah)...",
+  "state": "error",
+  "message": "Render gagal: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'clone')\n    at applyStateAtTime (file:///C:/data/animasi/jobs/2026-12-22_030454/animation.html:919:33)\n    at window.__setSimTime (file:///C:/data/animasi/jobs/2026-12-22_030454/animation.html:957:5)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:15)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
   "extra": {}
 }
