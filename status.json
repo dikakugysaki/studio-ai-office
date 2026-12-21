@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 17:00:25",
+  "updated_at": "2026-12-21 17:00:34",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v6.1...",
+  "state": "qa_fail",
+  "message": "Frame 2.0s terlalu datar/polos (stddev=3.0, mean=0.0).; Frame 15.3s terlalu datar/polos (stddev=3.0, mean=0.0).; Frame 36.6s terlalu datar/polos (stddev=3.0, mean=0.0).; Frame 59.0s terlalu datar/polos (stddev=3.0, mean=0.0).",
   "extra": {}
 }
