@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 20:38:45",
+  "updated_at": "2026-12-21 20:39:01",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Merender frame-by-frame 12fps (anti patah-patah)...",
+  "state": "error",
+  "message": "Render gagal: Frame awal hitam/kosong (stddev=0.00) -> abort cepat sebelum render penuh.",
   "extra": {}
 }
