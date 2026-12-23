@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-24 04:30:43",
+  "updated_at": "2026-12-24 04:35:15",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Nekat Bikin Cokelat Dari Nol, Malah Disita Petugas? #Shorts (`2026-12-24_010335_lumenstik`)",
+  "extra": {
+    "job_id": "2026-12-24_010335_lumenstik"
+  }
 }
