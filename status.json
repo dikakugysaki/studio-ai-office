@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-24 04:35:15",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Nekat Bikin Cokelat Dari Nol, Malah Disita Petugas? #Shorts (`2026-12-24_010335_lumenstik`)",
-  "extra": {
-    "job_id": "2026-12-24_010335_lumenstik"
-  }
+  "updated_at": "2026-12-24 05:35:48",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Tahap 1/3: AI membangun dunia Cinema Chiaroscuro PBR v13.0...",
+  "extra": {}
 }
