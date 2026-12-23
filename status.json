@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 02:09:42",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "updated_at": "2026-12-24 02:10:36",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "error",
+  "message": "Render gagal: Error init JS/3D pada frame 0: Stage2Error: leg.add is not a function -> abort cepat sebelum render penuh.",
   "extra": {}
 }
