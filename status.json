@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 00:26:16",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "error",
-  "message": "Pipeline error: Semua AI/API key gagal pada langkah `agent_1_riset` setelah 10 percobaan. Error terakhir: Batas percobaan LLM (10) tercapai pada `agent_1_riset`.",
+  "updated_at": "2026-12-24 00:31:30",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Riset sub-niche, tren US & ide viral YouTube...",
   "extra": {}
 }
