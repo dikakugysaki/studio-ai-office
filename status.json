@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 00:22:01",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2026-12-24 00:23:28",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
   "state": "working",
-  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
+  "message": "[LUMENSTIK/ID] Riset sub-niche, tren ID & ide viral YouTube...",
   "extra": {}
 }
