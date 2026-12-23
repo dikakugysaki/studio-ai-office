@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 02:01:40",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "[Naskah] Terlalu banyak location_hint unik (5); maksimal 2 set identik.",
+  "updated_at": "2026-12-24 02:03:23",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover 2-speaker per beat & menghitung timing...",
   "extra": {}
 }
