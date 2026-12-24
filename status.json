@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 03:29:17",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Why Your Brain Stretches And Shrinks Time #Shorts (`2026-12-25_031123_claytwist`)",
+  "updated_at": "2026-12-25 03:29:30",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Menulis naskah: The Internet Theory That Judges Your",
   "extra": {
-    "job_id": "2026-12-25_031123_claytwist",
     "prebuild": {
       "running": true,
       "ready": false,
