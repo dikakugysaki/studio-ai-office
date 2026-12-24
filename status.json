@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-24 20:55:00",
+  "updated_at": "2026-12-24 20:57:39",
   "active_agent": 4,
   "agent_name": "Dito Animator",
   "state": "working",
   "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
-  "extra": {}
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_205503_lumenstik",
+      "title": "Mitos atau Fakta: Mi Instan Dulu Adalah Obat Penyelamat?",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Mitos atau Fakta: Mi Instan Dulu Adalah Obat Penyelamat?"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
