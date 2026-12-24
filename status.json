@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:17:29",
+  "updated_at": "2026-12-25 00:17:53",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Alasan Warung Sering Kasih Kembalian Permen #Shorts (`2026-12-24_004319_lumenstik`)\nLink: https://youtube.com/shorts/nNkrdFauToM (jadwal: 2026-12-27 12:15 WIB)",
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/nNkrdFauToM",
     "prebuild": {
       "running": false,
       "ready": false,
