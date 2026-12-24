@@ -1,38 +1,33 @@
 {
-  "updated_at": "2026-12-24 12:02:18",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 12:14:10",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "message": "Merender paralel 2w: 158/1576 (10%)...",
   "extra": {
     "prebuild": {
-      "running": false,
+      "running": true,
       "ready": false,
-      "job_id": "2026-12-24_103811_claytwist",
-      "title": "Dika Charges His Landlord For Storage Fees",
-      "step": 3,
-      "step_name": "Bima Audio",
-      "state": "error",
-      "summary": "Gagal: edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local",
+      "job_id": "2026-12-24_120220_lumenstik",
+      "title": "Kenapa Tembok Besar China Gagal Total Jaga Perbatasan?",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "Dika Charges His Landlord For Storage Fees"
+          "summary": "Kenapa Tembok Besar China Gagal Total Jaga Perbatasan?"
         },
         "2": {
           "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (146 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Menyusun naskah..."
         }
       },
       "tts_fallback": false,
-      "error": "edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts'"
+      "error": ""
     }
   }
 }
