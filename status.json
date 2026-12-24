@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-24 20:59:53",
+  "updated_at": "2026-12-24 21:17:33",
   "active_agent": 4,
   "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-24_205503_lumenstik",
-      "title": "Mitos atau Fakta: Mi Instan Dulu Adalah Obat Penyelamat?",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Mitos atau Fakta: Mi Instan Dulu Adalah Obat Penyelamat?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (182 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 77.0s (Gemini TTS)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
+  "extra": {}
 }
