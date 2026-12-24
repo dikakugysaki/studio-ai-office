@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-24 21:30:26",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2026-12-24 21:32:09",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Render laptop 50% (882/1764 frame) | GPU | ETA ~801s",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-24_211735_claytwist",
-      "title": "The Surprising History Of The Paper Clip",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "The Surprising History Of The Paper Clip"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (177 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 75.2s (Gemini TTS)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
+  "extra": {}
 }
