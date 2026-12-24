@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 14:33:35",
+  "updated_at": "2026-12-24 14:41:16",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender paralel 2w: 651/1626 (40%)...",
+  "message": "Merender paralel 2w: 813/1626 (50%)...",
   "extra": {
     "prebuild": {
-      "running": true,
+      "running": false,
       "ready": false,
       "job_id": "2026-12-24_135824_claytwist",
       "title": "The Brutal Truth About Why We Agree With Others",
       "step": 3,
       "step_name": "Bima Audio",
-      "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "state": "error",
+      "summary": "Gagal: edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,7 +32,7 @@
         }
       },
       "tts_fallback": false,
-      "error": ""
+      "error": "edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts'"
     }
   }
 }
