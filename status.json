@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 00:21:31",
+  "updated_at": "2026-12-25 00:21:36",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "state": "done",
+  "message": "Terunggah: Why High Heels Were Invented For Butcher Slaughters (`2026-12-24_010411_claytwist`)\nLink: https://youtube.com/shorts/dHFPWX8HLbs (jadwal: 2026-12-25 15:30 ET (26/12 03:30 WIB))",
   "extra": {
+    "video_url": "https://youtube.com/shorts/dHFPWX8HLbs",
     "prebuild": {
       "running": false,
       "ready": false,
