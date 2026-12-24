@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 10:59:28",
+  "updated_at": "2026-12-24 11:07:19",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender paralel 2w: 453/1508 (30%)...",
+  "message": "Merender paralel 2w: 604/1508 (40%)...",
   "extra": {
     "prebuild": {
-      "running": true,
+      "running": false,
       "ready": false,
       "job_id": "2026-12-24_103811_claytwist",
       "title": "Dika Charges His Landlord For Storage Fees",
       "step": 3,
       "step_name": "Bima Audio",
-      "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "state": "error",
+      "summary": "Gagal: edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,7 +32,7 @@
         }
       },
       "tts_fallback": false,
-      "error": ""
+      "error": "edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts'"
     }
   }
 }
