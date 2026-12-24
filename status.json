@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 04:43:31",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 58.45 MB (59853 KB) (140s)",
+  "updated_at": "2026-12-25 04:43:43",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
+  "state": "working",
+  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
   "extra": {
     "prebuild": {
       "running": false,
