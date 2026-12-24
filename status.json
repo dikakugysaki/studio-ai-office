@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-24 10:31:44",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Alasan Warung Sering Kasih Kembalian Permen #Shorts (`2026-12-24_004319_lumenstik`)",
-  "extra": {
-    "job_id": "2026-12-24_004319_lumenstik"
-  }
+  "updated_at": "2026-12-24 10:31:50",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
+  "extra": {}
 }
