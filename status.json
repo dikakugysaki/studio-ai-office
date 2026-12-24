@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-24 22:45:54",
+  "updated_at": "2026-12-24 22:46:30",
   "active_agent": 2,
   "agent_name": "Nadia Naskah",
   "state": "working",
   "message": "[CLAYTWIST/EN] Menulis naskah: The Library Book That Was 80 Years L",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-24_223943_lumenstik",
-      "title": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "7 beat (181 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 77.1s (Gemini TTS)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "extra": {}
 }
