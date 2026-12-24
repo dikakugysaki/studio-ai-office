@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 21:35:57",
+  "updated_at": "2026-12-24 21:36:30",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Render frame 100% (1764 frame) — FFmpeg sedang encode MP4...",
+  "state": "done",
+  "message": "Render laptop selesai: 65.75 MB (67323 KB) (256s)",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_213213_lumenstik",
       "title": "Kenapa Pembangunan Bandara Baru Sangat Penting?",
-      "step": 3,
-      "step_name": "Bima Audio",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,8 +27,13 @@
         },
         "3": {
           "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 70.1s (Gemini TTS)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
       "tts_fallback": false,
