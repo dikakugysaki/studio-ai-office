@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 03:14:15",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 41.06 MB (42048 KB) (172s)",
+  "updated_at": "2026-12-25 03:14:29",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Stream audio tidak ditemukan di video.",
   "extra": {
     "prebuild": {
       "running": true,
