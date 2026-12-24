@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 00:12:23",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "error",
-  "message": "Pipeline error: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts', '--voice', 'id-ID-ArdiNeural', '--pitch=-6Hz', '--text=Banyak yang mengira ingatan buruk awet karena terus dipikirkan. Padahal fokus ingatanmu bekerja persis seperti lampu sorot yang menyorot tajam ke satu arah saja.', '--write-media', 'C:\\\\data\\\\animasi\\\\jobs\\\\2026-12-25_000202_lumenstik\\\\beat_03.edge.mp3']' returned non-zero exit status 1.",
+  "updated_at": "2026-12-25 00:16:59",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
     "prebuild": {
       "running": false,
