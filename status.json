@@ -1,24 +1,34 @@
 {
-  "updated_at": "2026-12-24 21:17:50",
+  "updated_at": "2026-12-24 21:20:02",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 0% (30/1764 frame) | GPU | ETA ~3071s",
+  "message": "Render laptop 10% (177/1764 frame) | GPU | ETA ~1631s",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_211735_claytwist",
-      "title": "",
-      "step": 1,
-      "step_name": "Raka Riset",
+      "title": "The Surprising History Of The Paper Clip",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Riset topik berikutnya...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
+          "state": "done",
+          "summary": "The Surprising History Of The Paper Clip"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (177 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Riset topik berikutnya..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
