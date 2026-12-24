@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-24 15:36:43",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 15:52:01",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "message": "Merender paralel 2w: 180/1797 (10%)...",
   "extra": {
     "prebuild": {
-      "running": false,
+      "running": true,
       "ready": false,
-      "job_id": "2026-12-24_135824_claytwist",
-      "title": "The Brutal Truth About Why We Agree With Others",
+      "job_id": "2026-12-24_153648_lumenstik",
+      "title": "Air Hujan Asli Ternyata Tidak Bening? Ini Buktinya",
       "step": 3,
       "step_name": "Bima Audio",
-      "state": "error",
-      "summary": "Gagal: edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local",
+      "state": "working",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "The Brutal Truth About Why We Agree With Others"
+          "summary": "Air Hujan Asli Ternyata Tidak Bening? Ini Buktinya"
         },
         "2": {
           "name": "Nadia Naskah",
           "state": "done",
-          "summary": "8 beat (149 kata)"
+          "summary": "8 beat (161 kata)"
         },
         "3": {
           "name": "Bima Audio",
@@ -32,7 +32,7 @@
         }
       },
       "tts_fallback": false,
-      "error": "edge-tts gagal 3x (en-US-GuyNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts'"
+      "error": ""
     }
   }
 }
