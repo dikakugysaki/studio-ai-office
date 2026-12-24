@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-24 19:16:34",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2026-12-24 20:55:00",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Merender paralel 2w: 1235/1764 (70%)...",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-24_173449_claytwist",
-      "title": "Inside the Growing Health Club Industry",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Inside the Growing Health Club Industry"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (151 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 65.3s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": true,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
+  "extra": {}
 }
