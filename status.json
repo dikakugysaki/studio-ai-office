@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-24 22:45:35",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Bukan Karena Hantu! Ini Asal Usul Nama Pulau Penyengat #Shorts (`2026-12-24_002327_lumenstik`)",
+  "updated_at": "2026-12-24 22:45:54",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Menulis naskah: The Library Book That Was 80 Years L",
   "extra": {
-    "job_id": "2026-12-24_002327_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_223943_lumenstik",
       "title": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik",
-      "step": 3,
-      "step_name": "Bima Audio",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -28,8 +27,13 @@
         },
         "3": {
           "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 77.1s (Gemini TTS)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
       "tts_fallback": false,
