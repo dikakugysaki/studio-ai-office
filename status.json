@@ -1,22 +1,8 @@
 {
-  "updated_at": "2026-12-25 02:47:31",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2026-12-25 03:00:52",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
   "state": "working",
-  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "",
-      "title": "",
-      "step": 0,
-      "step_name": "",
-      "state": "working",
-      "summary": "Mulai saat render 2026-12-25_011512_claytwist...",
-      "steps": {},
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "message": "[LUMENSTIK/ID] Riset sub-niche, tren ID & ide viral YouTube...",
+  "extra": {}
 }
