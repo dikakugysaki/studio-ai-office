@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-25 03:31:32",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Why Your Brain Stretches And Shrinks Time #Shorts (`2026-12-25_031123_claytwist`)\nLink: https://youtube.com/shorts/wu1UVOgRJl8 (jadwal: 2026-12-25 12:15 ET (26/12 00:15 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/wu1UVOgRJl8"
-  }
+  "updated_at": "2026-12-25 03:34:47",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
+  "extra": {}
 }
