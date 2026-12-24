@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 05:47:36",
+  "updated_at": "2026-12-25 05:48:42",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 20% (423/2111 frame) | GPU | ETA ~81s",
+  "message": "Render frame 100% (2111 frame) — FFmpeg sedang encode MP4...",
   "extra": {
     "prebuild": {
       "running": false,
