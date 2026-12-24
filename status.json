@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-24 21:44:07",
+  "updated_at": "2026-12-24 21:48:38",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Kenapa Bandara Lama Jogja Harus Ditinggalkan? #Shorts (`2026-12-24_213213_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-24_213213_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_214122_claytwist",
       "title": "Why A Fake Army Fooled An Entire Superpower",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +23,18 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (162 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 63.5s (Gemini TTS)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
       "tts_fallback": false,
