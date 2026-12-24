@@ -1,38 +1,43 @@
 {
-  "updated_at": "2026-12-25 01:15:09",
+  "updated_at": "2026-12-25 01:45:17",
   "active_agent": 4,
   "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 6 set 3D, kostum & koreografi...",
   "extra": {
     "prebuild": {
       "running": false,
-      "ready": false,
-      "job_id": "2026-12-24_235552_lumenstik",
-      "title": "Misteri Tenggelamnya Feri Virgo Transport 8 di Laut Jawa",
-      "step": 3,
-      "step_name": "Bima Audio",
-      "state": "error",
-      "summary": "Gagal: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Loca",
+      "ready": true,
+      "job_id": "2026-12-25_011512_claytwist",
+      "title": "How Car Rental Agencies Serve Temporary Transportation Needs",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "Misteri Tenggelamnya Feri Virgo Transport 8 di Laut Jawa"
+          "summary": "How Car Rental Agencies Serve Temporary Transportation Needs"
         },
         "2": {
           "name": "Nadia Naskah",
           "state": "done",
-          "summary": "7 beat (173 kata)"
+          "summary": "8 beat (167 kata)"
         },
         "3": {
           "name": "Bima Audio",
-          "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "state": "done",
+          "summary": "voice.mp3 65.7s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
-      "tts_fallback": false,
-      "error": "edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts"
+      "tts_fallback": true,
+      "error": ""
     }
   }
 }
