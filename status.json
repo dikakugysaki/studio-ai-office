@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:02:01",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Bumi Direm Satu Detik, Airnya Malah Menghantam! #Shorts (`2026-12-24_225646_lumenstik`)",
+  "updated_at": "2026-12-25 00:02:21",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Alasan Otak Selalu Ingat Kenangan Pa",
   "extra": {
-    "job_id": "2026-12-24_225646_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
