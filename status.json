@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-24 22:56:42",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 23:24:18",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {}
+  "message": "Render laptop 70% (1332/1902 frame) | GPU | ETA ~222s",
+  "extra": {
+    "prebuild": {
+      "running": false,
+      "ready": true,
+      "job_id": "2026-12-24_225646_lumenstik",
+      "title": "Jika Bumi Berhenti Berputar 1 Detik, Apa yang Hilang?",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Jika Bumi Berhenti Berputar 1 Detik, Apa yang Hilang?"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (163 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 73.6s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
+        }
+      },
+      "tts_fallback": true,
+      "error": ""
+    }
+  }
 }
