@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 04:40:03",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
+  "updated_at": "2026-12-25 04:41:09",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
   "extra": {
     "prebuild": {
       "running": false,
