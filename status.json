@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 03:14:29",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Stream audio tidak ditemukan di video.",
+  "updated_at": "2026-12-25 03:16:23",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render laptop 70% (1148/1640 frame) | GPU | ETA ~9s",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-25_031123_claytwist",
       "title": "Why Your Brain Thinks Yesterday Felt Like A Month Ago",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +22,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (175 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
