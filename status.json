@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 04:25:51",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Stream audio tidak ditemukan di video.",
+  "updated_at": "2026-12-25 04:27:36",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render frame 100% (1880 frame) — FFmpeg sedang encode MP4...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-25_042329_claytwist",
       "title": "The Secrets of Ancient Roman Architecture",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +22,18 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (164 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 70.7s (Gemini Lite TTS (gratis))"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
       "tts_fallback": false,
