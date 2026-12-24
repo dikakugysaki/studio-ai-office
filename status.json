@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 01:03:14",
-  "active_agent": 3,
-  "agent_name": "Bima Audio",
-  "state": "working",
-  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
+  "updated_at": "2026-12-25 01:04:15",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts', '--voice', 'id-ID-ArdiNeural', '--rate=+2%', '--text=Maaf lama menunggu, tadi saya urus kontrak bintang utama kita! Ternyata cuma lampu sorot di kepalaku yang kelewat terang, panggung aman.', '--write-media', 'C:\\\\data\\\\animasi\\\\jobs\\\\2026-12-25_000202_lumenstik\\\\beat_07.edge.mp3']' returned non-zero exit status 1.",
   "extra": {
     "prebuild": {
       "running": false,
