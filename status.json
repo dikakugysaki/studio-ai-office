@@ -1,43 +1,32 @@
 {
-  "updated_at": "2026-12-24 23:30:25",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: An 80-Year-Old Library Book Arrived With A Lottery Ticket #Shorts (`2026-12-24_224538_claytwist`)",
+  "updated_at": "2026-12-24 23:32:28",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render frame 100% (1767 frame) — FFmpeg sedang encode MP4...",
   "extra": {
-    "job_id": "2026-12-24_224538_claytwist",
     "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-24_225646_lumenstik",
-      "title": "Jika Bumi Berhenti Berputar 1 Detik, Apa yang Hilang?",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_233031_claytwist",
+      "title": "What Do We Know About Earth's Rotation?",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "Jika Bumi Berhenti Berputar 1 Detik, Apa yang Hilang?"
+          "summary": "What Do We Know About Earth's Rotation?"
         },
         "2": {
           "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (163 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 73.6s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
+          "state": "working",
+          "summary": "Menyusun naskah..."
         }
       },
-      "tts_fallback": true,
+      "tts_fallback": false,
       "error": ""
     }
   }
