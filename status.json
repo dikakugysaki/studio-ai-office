@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 04:46:35",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Why Pink Used to Be a Men's Color #Shorts (`2026-12-25_041234_claytwist`)\nLink: https://youtube.com/shorts/E60riMiJXPQ (jadwal: 2026-12-26 12:15 ET (27/12 00:15 WIB))",
+  "updated_at": "2026-12-25 04:47:25",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render laptop 20% (362/1808 frame) | GPU | ETA ~43s",
   "extra": {
-    "video_url": "https://youtube.com/shorts/E60riMiJXPQ",
     "prebuild": {
       "running": true,
       "ready": false,
