@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 06:01:40",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Why Earth's Daily Clock Just Started Changing Speed #Shorts (`2026-12-25_050640_claytwist`)",
+  "updated_at": "2026-12-25 06:01:55",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Kenapa Sendok Makan Stainless Tiba-t",
   "extra": {
-    "job_id": "2026-12-25_050640_claytwist",
     "prebuild": {
       "running": true,
       "ready": false,
