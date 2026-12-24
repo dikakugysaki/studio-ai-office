@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 18:20:25",
+  "updated_at": "2026-12-24 18:27:02",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender paralel 2w: 1412/1764 (80%)...",
+  "message": "Merender paralel 2w: 1588/1764 (90%)...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_173449_claytwist",
       "title": "Inside the Growing Health Club Industry",
-      "step": 3,
-      "step_name": "Bima Audio",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,11 +27,16 @@
         },
         "3": {
           "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 65.3s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
-      "tts_fallback": false,
+      "tts_fallback": true,
       "error": ""
     }
   }
