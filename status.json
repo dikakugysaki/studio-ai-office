@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 00:02:21",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-25 00:05:48",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Alasan Otak Selalu Ingat Kenangan Pa",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {
     "prebuild": {
-      "running": true,
+      "running": false,
       "ready": false,
       "job_id": "2026-12-24_235552_lumenstik",
       "title": "Misteri Tenggelamnya Feri Virgo Transport 8 di Laut Jawa",
-      "step": 2,
-      "step_name": "Nadia Naskah",
-      "state": "working",
-      "summary": "Menyusun naskah...",
+      "step": 3,
+      "step_name": "Bima Audio",
+      "state": "error",
+      "summary": "Gagal: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Loca",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,12 +22,17 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "7 beat (173 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
-      "error": ""
+      "error": "edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts"
     }
   }
 }
