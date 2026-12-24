@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:19:36",
+  "updated_at": "2026-12-25 00:19:59",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Kenapa Bandara Lama Jogja Harus Ditinggalkan? #Shorts (`2026-12-24_213213_lumenstik`)\nLink: https://youtube.com/shorts/vpTPPXC1gks (jadwal: 2026-12-26 12:15 WIB)",
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/vpTPPXC1gks",
     "prebuild": {
       "running": false,
       "ready": false,
