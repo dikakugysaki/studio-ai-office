@@ -2,7 +2,7 @@
   "updated_at": "2026-12-24 10:31:50",
   "active_agent": 8,
   "agent_name": "Yusuf Upload",
-  "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "state": "error",
+  "message": "Upload DILEWATI (`2026-12-20_160844`): Kenapa Bromo Disebut Kota Api? #Shorts\nAlasan: dry-run",
   "extra": {}
 }
