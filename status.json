@@ -1,20 +1,31 @@
 {
-  "updated_at": "2026-12-25 04:59:19",
+  "updated_at": "2026-12-25 05:01:51",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender frame-by-frame 30fps (anti patah-patah)...",
+  "message": "Render frame 100% (1689 frame) — FFmpeg sedang encode MP4...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
-      "job_id": "",
-      "title": "",
-      "step": 0,
-      "step_name": "",
+      "job_id": "2026-12-25_045920_lumenstik",
+      "title": "Rahasia Kenapa Kita Gampang Percaya Berita Bohong",
+      "step": 2,
+      "step_name": "Nadia Naskah",
       "state": "working",
-      "summary": "Mulai saat render 2026-12-25_044448_claytwist...",
-      "steps": {},
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Rahasia Kenapa Kita Gampang Percaya Berita Bohong"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
       "tts_fallback": false,
       "error": ""
     }
