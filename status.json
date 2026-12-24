@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 03:16:40",
+  "updated_at": "2026-12-25 03:17:06",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Render frame 100% (1640 frame) — FFmpeg sedang encode MP4...",
+  "state": "done",
+  "message": "Render laptop selesai: 42.63 MB (43656 KB) (152s)",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-25_031123_claytwist",
       "title": "Why Your Brain Thinks Yesterday Felt Like A Month Ago",
-      "step": 3,
-      "step_name": "Bima Audio",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,11 +27,16 @@
         },
         "3": {
           "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 72.7s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
-      "tts_fallback": false,
+      "tts_fallback": true,
       "error": ""
     }
   }
