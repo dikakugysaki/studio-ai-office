@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-24 10:38:09",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 10:46:45",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {}
+  "message": "Merender paralel 2w: 151/1508 (10%)...",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_103811_claytwist",
+      "title": "Dika Charges His Landlord For Storage Fees",
+      "step": 3,
+      "step_name": "Bima Audio",
+      "state": "working",
+      "summary": "Membuat voice.mp3...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Dika Charges His Landlord For Storage Fees"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (146 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "working",
+          "summary": "Membuat voice.mp3..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
