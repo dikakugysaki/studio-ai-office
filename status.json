@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 21:20:02",
+  "updated_at": "2026-12-24 21:23:09",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 10% (177/1764 frame) | GPU | ETA ~1631s",
+  "message": "Render laptop 20% (353/1764 frame) | GPU | ETA ~1496s",
   "extra": {
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-24_211735_claytwist",
       "title": "The Surprising History Of The Paper Clip",
-      "step": 3,
-      "step_name": "Bima Audio",
-      "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,8 +27,13 @@
         },
         "3": {
           "name": "Bima Audio",
-          "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "state": "done",
+          "summary": "voice.mp3 75.2s (Gemini TTS)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
       "tts_fallback": false,
