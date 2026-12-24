@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 00:20:51",
+  "updated_at": "2026-12-25 00:20:58",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "state": "done",
+  "message": "Terunggah: Beli Yakult Rp2.600 Parkir Rp5.000, Jukir Skakmat! #Shorts (`2026-12-24_003725_lumenstik`)\nLink: https://youtube.com/shorts/5YH1gE0N7wQ (jadwal: 2026-12-28 09:00 WIB)",
   "extra": {
+    "video_url": "https://youtube.com/shorts/5YH1gE0N7wQ",
     "prebuild": {
       "running": false,
       "ready": false,
