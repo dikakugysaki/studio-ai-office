@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-24 22:39:40",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 6 set 3D, kostum & koreografi...",
-  "extra": {}
+  "updated_at": "2026-12-24 22:40:08",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "done",
+  "message": "Render laptop selesai: 71.01 MB (72713 KB) (25s)",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_223943_lumenstik",
+      "title": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
