@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:19:03",
+  "updated_at": "2026-12-25 00:19:25",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Nekat Bikin Cokelat Dari Nol, Malah Disita Petugas? #Shorts (`2026-12-24_010335_lumenstik`)\nLink: https://youtube.com/shorts/3ca8u7CMNKw (jadwal: 2026-12-27 09:00 WIB)",
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/3ca8u7CMNKw",
     "prebuild": {
       "running": false,
       "ready": false,
