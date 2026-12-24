@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-25 04:44:35",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-25 04:44:48",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 5 set 3D, kostum & koreografi...",
-  "extra": {}
+  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "",
+      "title": "",
+      "step": 0,
+      "step_name": "",
+      "state": "working",
+      "summary": "Mulai saat render 2026-12-25_043140_lumenstik...",
+      "steps": {},
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
