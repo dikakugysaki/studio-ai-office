@@ -1,16 +1,15 @@
 {
-  "updated_at": "2026-12-25 05:06:35",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Playing Silent Chess Across A Dizzling Alley #Shorts (`2026-12-25_044448_claytwist`)",
+  "updated_at": "2026-12-25 05:19:30",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Merender frame-by-frame 30fps (anti patah-patah)...",
   "extra": {
-    "job_id": "2026-12-25_044448_claytwist",
     "prebuild": {
       "running": false,
       "ready": true,
-      "job_id": "2026-12-25_045920_lumenstik",
-      "title": "Rahasia Kenapa Kita Gampang Percaya Berita Bohong",
+      "job_id": "2026-12-25_050640_claytwist",
+      "title": "How Earth's Rotation Works",
       "step": 4,
       "step_name": "Dito Animator",
       "state": "ready",
@@ -19,17 +18,17 @@
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "Rahasia Kenapa Kita Gampang Percaya Berita Bohong"
+          "summary": "How Earth's Rotation Works"
         },
         "2": {
           "name": "Nadia Naskah",
           "state": "done",
-          "summary": "8 beat (166 kata)"
+          "summary": "8 beat (170 kata)"
         },
         "3": {
           "name": "Bima Audio",
           "state": "done",
-          "summary": "voice.mp3 70.4s (Gemini Lite TTS (gratis))"
+          "summary": "voice.mp3 79.5s (Gemini Lite TTS (gratis))"
         },
         "4": {
           "name": "Dito Animator",
