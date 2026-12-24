@@ -1,24 +1,29 @@
 {
-  "updated_at": "2026-12-25 04:45:17",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
+  "updated_at": "2026-12-25 04:46:21",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
   "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-25_044448_claytwist",
       "title": "The Mystery Of The Midnight Chess Match Across Balconies",
-      "step": 1,
-      "step_name": "Raka Riset",
-      "state": "done",
-      "summary": "The Mystery Of The Midnight Chess Match Across Balconies",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
           "summary": "The Mystery Of The Midnight Chess Match Across Balconies"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
         }
       },
       "tts_fallback": false,
