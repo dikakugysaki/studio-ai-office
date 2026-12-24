@@ -2,8 +2,8 @@
   "updated_at": "2026-12-24 21:58:29",
   "active_agent": 8,
   "agent_name": "Yusuf Upload",
-  "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "state": "error",
+  "message": "Upload DILEWATI (`2026-12-24_002500_claytwist`): Hammer-Proof Glass That Explodes From A Single Snip #Shorts\nAlasan: client_secret.json belum dipasang",
   "extra": {
     "prebuild": {
       "running": false,
