@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-24 22:44:01",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
-  "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "updated_at": "2026-12-24 22:45:35",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
+  "state": "done",
+  "message": "Menunggu review Telegram: Bukan Karena Hantu! Ini Asal Usul Nama Pulau Penyengat #Shorts (`2026-12-24_002327_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-24_002327_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_223943_lumenstik",
       "title": "Misteri Kursi 'Keramat' Di Pojok Gerbong Kereta Rel Listrik",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +23,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "7 beat (181 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
