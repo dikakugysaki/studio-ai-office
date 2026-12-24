@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 04:31:38",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Why Pink Used to Be a Men's Color #Shorts (`2026-12-25_041234_claytwist`)",
+  "updated_at": "2026-12-25 04:31:59",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Bagaimana Jika Seluruh Internet di D",
   "extra": {
-    "job_id": "2026-12-25_041234_claytwist",
     "prebuild": {
       "running": true,
       "ready": false,
