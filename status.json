@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 06:01:55",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-25 06:04:24",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Kenapa Sendok Makan Stainless Tiba-t",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-25_055429_lumenstik",
       "title": "Kisah Di Balik Novel Legendaris Pangeran Kecil",
-      "step": 3,
-      "step_name": "Bima Audio",
-      "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,11 +27,16 @@
         },
         "3": {
           "name": "Bima Audio",
-          "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "state": "done",
+          "summary": "voice.mp3 84.7s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
-      "tts_fallback": false,
+      "tts_fallback": true,
       "error": ""
     }
   }
