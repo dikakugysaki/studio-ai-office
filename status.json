@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-25 05:54:27",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-25 05:55:15",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
   "state": "working",
-  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 5 set 3D, kostum & koreografi...",
-  "extra": {}
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-25_055429_lumenstik",
+      "title": "Kisah Di Balik Novel Legendaris Pangeran Kecil",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Kisah Di Balik Novel Legendaris Pangeran Kecil"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
