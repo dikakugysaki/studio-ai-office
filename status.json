@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-24 15:31:18",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: When Your Boss Screws Up The Overtime Loophole #Shorts (`2026-12-24_003129_claytwist`)",
+  "updated_at": "2026-12-24 15:31:54",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Alasan Tersembunyi Kenapa Kita Suka ",
   "extra": {
-    "job_id": "2026-12-24_003129_claytwist",
     "prebuild": {
       "running": false,
       "ready": false,
