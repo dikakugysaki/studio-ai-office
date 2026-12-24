@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 21:58:30",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
-  "state": "error",
-  "message": "Upload DILEWATI (`2026-12-24_213213_lumenstik`): Kenapa Bandara Lama Jogja Harus Ditinggalkan? #Shorts\nAlasan: client_secret.json belum dipasang",
+  "updated_at": "2026-12-24 22:01:44",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
   "extra": {
     "prebuild": {
       "running": false,
