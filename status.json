@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-24 23:55:50",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 4 set 3D, kostum & koreografi...",
-  "extra": {}
+  "updated_at": "2026-12-24 23:57:37",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "done",
+  "message": "Render laptop selesai: 45.55 MB (46638 KB) (105s)",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_235552_lumenstik",
+      "title": "Misteri Tenggelamnya Feri Virgo Transport 8 di Laut Jawa",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Misteri Tenggelamnya Feri Virgo Transport 8 di Laut Jawa"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
