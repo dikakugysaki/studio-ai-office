@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-25 04:58:16",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
+  "updated_at": "2026-12-25 04:59:08",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-25_045537_lumenstik",
-      "title": "Dokumen VOC Ini Ungkap Rahasia Harta Karun yang Hilang?",
-      "step": 2,
-      "step_name": "Nadia Naskah",
-      "state": "working",
-      "summary": "Menyusun naskah...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Dokumen VOC Ini Ungkap Rahasia Harta Karun yang Hilang?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "working",
-          "summary": "Menyusun naskah..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 4 set 3D, kostum & koreografi...",
+  "extra": {}
 }
