@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 04:46:21",
+  "updated_at": "2026-12-25 04:46:35",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "state": "done",
+  "message": "Terunggah: Why Pink Used to Be a Men's Color #Shorts (`2026-12-25_041234_claytwist`)\nLink: https://youtube.com/shorts/E60riMiJXPQ (jadwal: 2026-12-26 12:15 ET (27/12 00:15 WIB))",
   "extra": {
+    "video_url": "https://youtube.com/shorts/E60riMiJXPQ",
     "prebuild": {
       "running": true,
       "ready": false,
