@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 11:52:19",
+  "updated_at": "2026-12-24 11:56:57",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: America Lost A Nuclear Bomb Right Here #Shorts (`2026-12-24_004258_claytwist`)",
   "extra": {
+    "job_id": "2026-12-24_004258_claytwist",
     "prebuild": {
       "running": false,
       "ready": false,
