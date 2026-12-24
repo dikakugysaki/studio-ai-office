@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-24 07:45:04",
+  "updated_at": "2026-12-24 07:49:28",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
-  "extra": {}
+  "state": "done",
+  "message": "Menunggu review Telegram: Why That Hotel Bill Just Jumped $90 At Checkout #Shorts (`2026-12-24_004928_claytwist`)",
+  "extra": {
+    "job_id": "2026-12-24_004928_claytwist"
+  }
 }
