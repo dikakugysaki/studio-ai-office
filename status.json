@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-25 03:29:30",
+  "updated_at": "2026-12-25 03:30:18",
   "active_agent": 2,
   "agent_name": "Nadia Naskah",
   "state": "working",
   "message": "[CLAYTWIST/EN] Menulis naskah: The Internet Theory That Judges Your",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-25_032158_lumenstik",
-      "title": "Kenapa Daerah Ini Disebut 'Kebun Jeruk' Padahal Penuh Stasiun TV?",
-      "step": 2,
-      "step_name": "Nadia Naskah",
-      "state": "working",
-      "summary": "Menyusun naskah...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Kenapa Daerah Ini Disebut 'Kebun Jeruk' Padahal Penuh Stasiun TV?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "working",
-          "summary": "Menyusun naskah..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "extra": {}
 }
