@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-25 04:43:43",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
+  "updated_at": "2026-12-25 04:44:35",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-25_042329_claytwist",
-      "title": "The Secrets of Ancient Roman Architecture",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "The Secrets of Ancient Roman Architecture"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (164 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 70.7s (Gemini Lite TTS (gratis))"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 5 set 3D, kostum & koreografi...",
+  "extra": {}
 }
