@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 05:55:22",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Playing Silent Chess Across A Dizzling Alley #Shorts (`2026-12-25_044448_claytwist`)\nLink: https://youtube.com/shorts/gEVmkD5vqUE (jadwal: 2026-12-26 15:30 ET (27/12 03:30 WIB))",
+  "updated_at": "2026-12-25 05:55:56",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render laptop 20% (477/2384 frame) | GPU | ETA ~66s",
   "extra": {
-    "video_url": "https://youtube.com/shorts/gEVmkD5vqUE",
     "prebuild": {
       "running": true,
       "ready": false,
