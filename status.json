@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-24 21:48:38",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Kenapa Bandara Lama Jogja Harus Ditinggalkan? #Shorts (`2026-12-24_213213_lumenstik`)",
+  "updated_at": "2026-12-24 21:49:30",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Kenapa Daerah Ini Disebut 'Pulau Han",
   "extra": {
-    "job_id": "2026-12-24_213213_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
