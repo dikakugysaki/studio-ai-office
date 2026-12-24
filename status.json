@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-25 03:31:15",
+  "updated_at": "2026-12-25 03:31:32",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Why Your Brain Stretches And Shrinks Time #Shorts (`2026-12-25_031123_claytwist`)\nLink: https://youtube.com/shorts/wu1UVOgRJl8 (jadwal: 2026-12-25 12:15 ET (26/12 00:15 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/wu1UVOgRJl8"
+  }
 }
