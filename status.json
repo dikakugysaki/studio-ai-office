@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-24 17:29:58",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Bukan Malas! Ini Alasan Psikologis Kenapa Kamu Suka Menunda #Shorts (`2026-12-24_003126_lumenstik`)",
+  "updated_at": "2026-12-24 17:30:16",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Menulis naskah: The Glass Paradox That Explores The ",
   "extra": {
-    "job_id": "2026-12-24_003126_lumenstik",
     "prebuild": {
       "running": false,
       "ready": false,
