@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-24 21:32:09",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 21:33:38",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
-  "extra": {}
+  "message": "Render laptop 60% (1082/1764 frame) | GPU | ETA ~621s",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_213213_lumenstik",
+      "title": "Kenapa Pembangunan Bandara Baru Sangat Penting?",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Kenapa Pembangunan Bandara Baru Sangat Penting?"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
