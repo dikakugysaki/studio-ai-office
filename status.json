@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-24 21:17:33",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 21:17:50",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Unified Scene Director v15.2: membangun 4 set 3D, kostum & koreografi sesuai naskah...",
-  "extra": {}
+  "message": "Render laptop 0% (30/1764 frame) | GPU | ETA ~3071s",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-24_211735_claytwist",
+      "title": "",
+      "step": 1,
+      "step_name": "Raka Riset",
+      "state": "working",
+      "summary": "Riset topik berikutnya...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "working",
+          "summary": "Riset topik berikutnya..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
