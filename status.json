@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 23:57:47",
+  "updated_at": "2026-12-25 00:02:01",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Bumi Direm Satu Detik, Airnya Malah Menghantam! #Shorts (`2026-12-24_225646_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-24_225646_lumenstik",
     "prebuild": {
       "running": true,
       "ready": false,
