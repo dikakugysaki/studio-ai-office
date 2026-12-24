@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-24 23:33:05",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Stream audio tidak ditemukan di video.",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-24_233031_claytwist",
-      "title": "What Do We Know About Earth's Rotation?",
-      "step": 2,
-      "step_name": "Nadia Naskah",
-      "state": "working",
-      "summary": "Menyusun naskah...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "What Do We Know About Earth's Rotation?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "working",
-          "summary": "Menyusun naskah..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "updated_at": "2026-12-24 23:55:50",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 4 set 3D, kostum & koreografi...",
+  "extra": {}
 }
