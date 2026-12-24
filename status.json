@@ -1,20 +1,26 @@
 {
-  "updated_at": "2026-12-25 04:44:48",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2026-12-25 04:45:17",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
   "state": "working",
-  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
-      "job_id": "",
-      "title": "",
-      "step": 0,
-      "step_name": "",
-      "state": "working",
-      "summary": "Mulai saat render 2026-12-25_043140_lumenstik...",
-      "steps": {},
+      "job_id": "2026-12-25_044448_claytwist",
+      "title": "The Mystery Of The Midnight Chess Match Across Balconies",
+      "step": 1,
+      "step_name": "Raka Riset",
+      "state": "done",
+      "summary": "The Mystery Of The Midnight Chess Match Across Balconies",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "The Mystery Of The Midnight Chess Match Across Balconies"
+        }
+      },
       "tts_fallback": false,
       "error": ""
     }
