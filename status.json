@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 18:50:50",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
-  "state": "error",
-  "message": "Upload DILEWATI (`2026-12-24_004319_lumenstik`): Alasan Warung Sering Kasih Kembalian Permen #Shorts\nAlasan: dry-run",
+  "updated_at": "2026-12-24 18:57:24",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Merender paralel 2w: 530/1764 (30%)...",
   "extra": {
     "prebuild": {
       "running": false,
