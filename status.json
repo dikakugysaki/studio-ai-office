@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 23:30:01",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "updated_at": "2026-12-24 23:30:25",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
+  "state": "done",
+  "message": "Menunggu review Telegram: An 80-Year-Old Library Book Arrived With A Lottery Ticket #Shorts (`2026-12-24_224538_claytwist`)",
   "extra": {
+    "job_id": "2026-12-24_224538_claytwist",
     "prebuild": {
       "running": false,
       "ready": true,
