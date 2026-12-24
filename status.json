@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:22:23",
+  "updated_at": "2026-12-25 00:22:39",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Bukan Malas! Ini Alasan Psikologis Kenapa Kamu Suka Menunda #Shorts (`2026-12-24_003126_lumenstik`)\nLink: https://youtube.com/shorts/Ua6dpqEgJoY (jadwal: 2026-12-29 09:00 WIB)",
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/Ua6dpqEgJoY",
     "prebuild": {
       "running": false,
       "ready": false,
