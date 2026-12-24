@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-24 21:36:43",
+  "updated_at": "2026-12-24 21:41:14",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Hammer-Proof Glass That Explodes From A Single Snip #Shorts (`2026-12-24_002500_claytwist`)",
   "extra": {
+    "job_id": "2026-12-24_002500_claytwist",
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-24_213213_lumenstik",
       "title": "Kenapa Pembangunan Bandara Baru Sangat Penting?",
       "step": 4,
       "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,8 +33,8 @@
         },
         "4": {
           "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
       "tts_fallback": false,
