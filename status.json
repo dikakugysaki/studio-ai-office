@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 15:52:01",
+  "updated_at": "2026-12-24 16:02:42",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender paralel 2w: 180/1797 (10%)...",
+  "message": "Merender paralel 2w: 360/1797 (20%)...",
   "extra": {
     "prebuild": {
-      "running": true,
+      "running": false,
       "ready": false,
       "job_id": "2026-12-24_153648_lumenstik",
       "title": "Air Hujan Asli Ternyata Tidak Bening? Ini Buktinya",
       "step": 3,
       "step_name": "Bima Audio",
-      "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "state": "error",
+      "summary": "Gagal: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Loca",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,7 +32,7 @@
         }
       },
       "tts_fallback": false,
-      "error": ""
+      "error": "edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts"
     }
   }
 }
