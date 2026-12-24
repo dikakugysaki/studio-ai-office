@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:20:08",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Bumi Direm Satu Detik, Airnya Malah Menghantam! #Shorts (`2026-12-24_225646_lumenstik`)\nLink: https://youtube.com/shorts/2EJOEY_epeE (jadwal: 2026-12-26 09:00 WIB)",
+  "updated_at": "2026-12-25 00:20:29",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/2EJOEY_epeE",
     "prebuild": {
       "running": false,
       "ready": false,
