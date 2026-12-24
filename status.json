@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-24 08:00:34",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Asal Usul Nama Semarang: Bukan dari Tokoh Semar #Shorts (`2026-12-20_082649`)",
-  "extra": {
-    "video_url": null
-  }
+  "updated_at": "2026-12-24 08:00:48",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
+  "extra": {}
 }
