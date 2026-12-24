@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 21:49:30",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-24 21:56:06",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Kenapa Daerah Ini Disebut 'Pulau Han",
+  "message": "Membuat voiceover multi-speaker per karakter & menghitung timing...",
   "extra": {
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-24_214122_claytwist",
       "title": "Why A Fake Army Fooled An Entire Superpower",
       "step": 4,
       "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,8 +32,8 @@
         },
         "4": {
           "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
       "tts_fallback": false,
