@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 05:57:38",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 34.36 MB (35189 KB) (189s)",
+  "updated_at": "2026-12-25 05:57:49",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
+  "state": "working",
+  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-25_055429_lumenstik",
       "title": "Kisah Di Balik Novel Legendaris Pangeran Kecil",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +22,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (193 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
