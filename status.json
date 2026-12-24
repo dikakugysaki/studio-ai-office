@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-25 04:31:59",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-25 04:33:38",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Bagaimana Jika Seluruh Internet di D",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-25_042329_claytwist",
       "title": "The Secrets of Ancient Roman Architecture",
       "step": 4,
       "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,8 +32,8 @@
         },
         "4": {
           "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
       "tts_fallback": false,
