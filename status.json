@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:18:14",
+  "updated_at": "2026-12-25 00:18:57",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Why That Hotel Bill Just Jumped $90 At Checkout #Shorts (`2026-12-24_004928_claytwist`)\nLink: https://youtube.com/shorts/BdGkrgRwUes (jadwal: 2026-12-25 09:00 ET (25/12 21:00 WIB))",
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/BdGkrgRwUes",
     "prebuild": {
       "running": false,
       "ready": false,
