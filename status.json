@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 17:25:20",
+  "updated_at": "2026-12-24 17:29:58",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Bukan Malas! Ini Alasan Psikologis Kenapa Kamu Suka Menunda #Shorts (`2026-12-24_003126_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-24_003126_lumenstik",
     "prebuild": {
       "running": false,
       "ready": false,
