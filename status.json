@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 15:31:54",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-24 15:33:51",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Alasan Tersembunyi Kenapa Kita Suka ",
+  "message": "Membuat voiceover multi-speaker per karakter & menghitung timing...",
   "extra": {
     "prebuild": {
       "running": false,
