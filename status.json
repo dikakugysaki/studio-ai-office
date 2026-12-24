@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 13:48:10",
+  "updated_at": "2026-12-24 13:52:32",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Beli Yakult Rp2.600 Parkir Rp5.000, Jukir Skakmat! #Shorts (`2026-12-24_003725_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-24_003725_lumenstik",
     "prebuild": {
       "running": false,
       "ready": false,
