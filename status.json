@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-25 06:04:24",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
+  "updated_at": "2026-12-25 06:05:06",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-25_055429_lumenstik",
-      "title": "Kisah Di Balik Novel Legendaris Pangeran Kecil",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Kisah Di Balik Novel Legendaris Pangeran Kecil"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (193 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 84.7s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": true,
-      "error": ""
-    }
-  }
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
+  "extra": {}
 }
