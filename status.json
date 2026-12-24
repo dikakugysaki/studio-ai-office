@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 00:22:18",
+  "updated_at": "2026-12-25 00:22:23",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "state": "done",
+  "message": "Terunggah: Bukan Malas! Ini Alasan Psikologis Kenapa Kamu Suka Menunda #Shorts (`2026-12-24_003126_lumenstik`)\nLink: https://youtube.com/shorts/Ua6dpqEgJoY (jadwal: 2026-12-29 09:00 WIB)",
   "extra": {
+    "video_url": "https://youtube.com/shorts/Ua6dpqEgJoY",
     "prebuild": {
       "running": false,
       "ready": false,
