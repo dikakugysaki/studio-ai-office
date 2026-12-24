@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 21:34:50",
+  "updated_at": "2026-12-24 21:35:57",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 10% (177/1764 frame) | GPU | ETA ~119s",
+  "message": "Render frame 100% (1764 frame) — FFmpeg sedang encode MP4...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_213213_lumenstik",
       "title": "Kenapa Pembangunan Bandara Baru Sangat Penting?",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +22,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (158 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
