@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24 15:26:47",
+  "updated_at": "2026-12-24 15:31:18",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: When Your Boss Screws Up The Overtime Loophole #Shorts (`2026-12-24_003129_claytwist`)",
   "extra": {
+    "job_id": "2026-12-24_003129_claytwist",
     "prebuild": {
       "running": false,
       "ready": false,
