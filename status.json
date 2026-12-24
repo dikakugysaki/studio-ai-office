@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-25 03:40:07",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-25 03:41:34",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {}
+  "message": "Render frame 100% (1503 frame) — FFmpeg sedang encode MP4...",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-25_034009_lumenstik",
+      "title": "Misteri Kucing Jingga yang Absen Saat Hujan Turun",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Misteri Kucing Jingga yang Absen Saat Hujan Turun"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
