@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-25 02:46:22",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
+  "updated_at": "2026-12-25 02:47:17",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-25_023923_lumenstik",
-      "title": "Kenapa Plastik Kresek Hitam Selalu Berbau Menyengat?",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Kenapa Plastik Kresek Hitam Selalu Berbau Menyengat?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (187 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 76.3s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
-        }
-      },
-      "tts_fallback": true,
-      "error": ""
-    }
-  }
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 5 set 3D, kostum & koreografi...",
+  "extra": {}
 }
