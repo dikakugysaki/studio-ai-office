@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 04:28:25",
+  "updated_at": "2026-12-25 04:31:38",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Why Pink Used to Be a Men's Color #Shorts (`2026-12-25_041234_claytwist`)",
   "extra": {
+    "job_id": "2026-12-25_041234_claytwist",
     "prebuild": {
       "running": true,
       "ready": false,
