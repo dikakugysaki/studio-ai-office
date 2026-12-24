@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24 12:14:10",
+  "updated_at": "2026-12-24 12:24:40",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender paralel 2w: 158/1576 (10%)...",
+  "message": "Merender paralel 2w: 316/1576 (20%)...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2026-12-24_120220_lumenstik",
       "title": "Kenapa Tembok Besar China Gagal Total Jaga Perbatasan?",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -22,8 +22,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (140 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
