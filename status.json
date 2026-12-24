@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:22:44",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: When Your Boss Screws Up The Overtime Loophole #Shorts (`2026-12-24_003129_claytwist`)\nLink: https://youtube.com/shorts/hVgZ6LuXxXo (jadwal: 2026-12-25 22:00 ET (26/12 10:00 WIB))",
+  "updated_at": "2026-12-25 00:22:55",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/hVgZ6LuXxXo",
     "prebuild": {
       "running": false,
       "ready": false,
