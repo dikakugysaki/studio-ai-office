@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-25 03:17:16",
+  "updated_at": "2026-12-25 03:21:52",
   "active_agent": 7,
   "agent_name": "Sari SEO",
-  "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "state": "done",
+  "message": "Menunggu review Telegram: Kenapa Susah Cari Pintu Keluar Mal? Ini Rahasianya #Shorts (`2026-12-25_030051_lumenstik`)",
   "extra": {
+    "job_id": "2026-12-25_030051_lumenstik",
     "prebuild": {
-      "running": true,
-      "ready": false,
+      "running": false,
+      "ready": true,
       "job_id": "2026-12-25_031123_claytwist",
       "title": "Why Your Brain Thinks Yesterday Felt Like A Month Ago",
       "step": 4,
       "step_name": "Dito Animator",
-      "state": "working",
-      "summary": "Merakit animation.html 3D...",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -32,8 +33,8 @@
         },
         "4": {
           "name": "Dito Animator",
-          "state": "working",
-          "summary": "Merakit animation.html 3D..."
+          "state": "done",
+          "summary": "HTML siap render!"
         }
       },
       "tts_fallback": true,
