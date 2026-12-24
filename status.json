@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-25 00:19:59",
+  "updated_at": "2026-12-25 00:20:08",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "state": "done",
+  "message": "Terunggah: Bumi Direm Satu Detik, Airnya Malah Menghantam! #Shorts (`2026-12-24_225646_lumenstik`)\nLink: https://youtube.com/shorts/2EJOEY_epeE (jadwal: 2026-12-26 09:00 WIB)",
   "extra": {
+    "video_url": "https://youtube.com/shorts/2EJOEY_epeE",
     "prebuild": {
       "running": false,
       "ready": false,
