@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 22:40:19",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
+  "updated_at": "2026-12-24 22:44:01",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
   "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
     "prebuild": {
       "running": true,
