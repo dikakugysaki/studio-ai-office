@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-25 04:23:27",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-25 04:24:39",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {}
+  "message": "Render laptop 30% (564/1880 frame) | GPU | ETA ~30s",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-25_042329_claytwist",
+      "title": "The Secrets of Ancient Roman Architecture",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "The Secrets of Ancient Roman Architecture"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
