@@ -1,38 +1,33 @@
 {
-  "updated_at": "2026-12-24 17:34:47",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-24 17:43:43",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "message": "Merender paralel 2w: 177/1764 (10%)...",
   "extra": {
     "prebuild": {
-      "running": false,
+      "running": true,
       "ready": false,
-      "job_id": "2026-12-24_153648_lumenstik",
-      "title": "Air Hujan Asli Ternyata Tidak Bening? Ini Buktinya",
-      "step": 3,
-      "step_name": "Bima Audio",
-      "state": "error",
-      "summary": "Gagal: edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Loca",
+      "job_id": "2026-12-24_173449_claytwist",
+      "title": "Inside the Growing Health Club Industry",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
       "steps": {
         "1": {
           "name": "Raka Riset",
           "state": "done",
-          "summary": "Air Hujan Asli Ternyata Tidak Bening? Ini Buktinya"
+          "summary": "Inside the Growing Health Club Industry"
         },
         "2": {
           "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (161 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Menyusun naskah..."
         }
       },
       "tts_fallback": false,
-      "error": "edge-tts gagal 3x (id-ID-ArdiNeural): Command '['C:\\\\Users\\\\admin\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python311\\\\python.exe', '-m', 'edge_tts"
+      "error": ""
     }
   }
 }
