@@ -1,8 +1,33 @@
 {
-  "updated_at": "2026-12-25 03:11:21",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-25 03:13:23",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
-  "extra": {}
+  "message": "Render laptop 60% (984/1640 frame) | GPU | ETA ~42s",
+  "extra": {
+    "prebuild": {
+      "running": true,
+      "ready": false,
+      "job_id": "2026-12-25_031123_claytwist",
+      "title": "Why Your Brain Thinks Yesterday Felt Like A Month Ago",
+      "step": 2,
+      "step_name": "Nadia Naskah",
+      "state": "working",
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Why Your Brain Thinks Yesterday Felt Like A Month Ago"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
+      "tts_fallback": false,
+      "error": ""
+    }
+  }
 }
