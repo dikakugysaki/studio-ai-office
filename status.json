@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 00:21:17",
+  "updated_at": "2026-12-25 00:21:31",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: America Lost A Nuclear Bomb Right Here #Shorts (`2026-12-24_004258_claytwist`)\nLink: https://youtube.com/shorts/ADQinqT1MT8 (jadwal: 2026-12-25 18:45 ET (26/12 06:45 WIB))",
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/ADQinqT1MT8",
     "prebuild": {
       "running": false,
       "ready": false,
