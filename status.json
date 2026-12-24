@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-24 08:02:34",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
-  "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
-  "extra": {}
+  "updated_at": "2026-12-24 08:02:45",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
+  "state": "done",
+  "message": "Terunggah: Mengapa Mie Instan Selalu Menggigit Lidah? Rahasia Pedasnya Terungkap #Shorts (`2026-12-20_133052`)",
+  "extra": {
+    "video_url": null
+  }
 }
