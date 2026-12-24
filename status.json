@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 04:24:39",
+  "updated_at": "2026-12-25 04:25:25",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 30% (564/1880 frame) | GPU | ETA ~30s",
+  "message": "Laptop selesai render — menunggu sinkronisasi final_short.mp4 via Syncthing...",
   "extra": {
     "prebuild": {
       "running": true,
