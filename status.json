@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-25 03:23:03",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Kenapa Susah Cari Pintu Keluar Mal? Ini Rahasianya #Shorts (`2026-12-25_030051_lumenstik`)\nLink: https://youtube.com/shorts/UwPIzR88ECU (jadwal: 2026-12-26 15:30 WIB)",
+  "updated_at": "2026-12-25 03:23:55",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Render frame 100% (1744 frame) — FFmpeg sedang encode MP4...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/UwPIzR88ECU",
     "prebuild": {
       "running": true,
       "ready": false,
