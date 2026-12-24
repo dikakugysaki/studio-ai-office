@@ -1,44 +1,8 @@
 {
-  "updated_at": "2026-12-24 21:41:14",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
-  "state": "done",
-  "message": "Menunggu review Telegram: Hammer-Proof Glass That Explodes From A Single Snip #Shorts (`2026-12-24_002500_claytwist`)",
-  "extra": {
-    "job_id": "2026-12-24_002500_claytwist",
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-24_213213_lumenstik",
-      "title": "Kenapa Pembangunan Bandara Baru Sangat Penting?",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Kenapa Pembangunan Bandara Baru Sangat Penting?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (158 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 70.1s (Gemini TTS)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "updated_at": "2026-12-24 21:41:20",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Unified Scene Director v15.2: membangun 5 set 3D, kostum & koreografi sesuai naskah...",
+  "extra": {}
 }
