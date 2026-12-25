@@ -1,43 +1,8 @@
 {
-  "updated_at": "2026-12-25 12:51:14",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "error",
-  "message": "Render gagal: Timeout menunggu hasil render laptop untuk 2026-12-25_104036_claytwist setelah 1802 detik. Pastikan laptop menyala, Tailscale/Syncthing terhubung, dan render_worker.py aktif.",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2026-12-25_114607_lumenstik",
-      "title": "Dilema Kucing Kantoran: Kenapa Dia Selalu Masuk ke Ruang Rapat?",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Dilema Kucing Kantoran: Kenapa Dia Selalu Masuk ke Ruang Rapat?"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "8 beat (170 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 75.5s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": true,
-      "error": ""
-    }
-  }
+  "updated_at": "2026-12-25 12:56:25",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 5 set 3D, kostum & koreografi...",
+  "extra": {}
 }
