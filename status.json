@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-26 05:33:12",
+  "updated_at": "2026-12-26 05:33:21",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Kenapa Trotoar Dibuat Lebih Tinggi dari Jalan? #Shorts (`2026-12-25_233736_lumenstik`)\nLink: https://youtube.com/shorts/8u42cRxY2kw (jadwal: 2026-12-28 15:30 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/8u42cRxY2kw"
+  }
 }
