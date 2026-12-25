@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 05:25:10",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Console error (1): Failed to load resource: net::ERR_CONNECTION_REFUSED",
+  "updated_at": "2026-12-26 05:25:35",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {}
 }
