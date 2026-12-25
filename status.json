@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-25 13:39:21",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 1 set 3D, kostum & koreografi...",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: unhashable type: 'slice' (File \"C:\\data\\animasi\\Studio.py\", line 11145, in agent_4_animator)",
   "extra": {}
 }
