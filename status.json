@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:41:49",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "error",
-  "message": "Pipeline error: Audit V20.0 animation.html belum lolos: [V20] Terdeteksi PMREMGenerator. (File \"C:\\data\\animasi\\Studio.py\", line 9197, in agent_4_animator)",
+  "updated_at": "2026-12-25 20:41:54",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "[V20] Core builder karakter 2D-in-3D buildCharacter hilang.; [V20] Core animator keyframe animateCharacter hilang.; [V20] Fungsi kamera 360° bebas window.getCameraAt hilang.",
   "extra": {}
 }
