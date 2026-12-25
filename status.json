@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-26 05:29:27",
+  "updated_at": "2026-12-26 05:29:35",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Niat Beli Air Mineral Kok Malah Kalap Belanja? #Shorts (`2026-12-25_221221_lumenstik`)\nLink: https://youtube.com/shorts/q-2BXjOA2b0 (jadwal: 2026-12-27 22:00 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/q-2BXjOA2b0"
+  }
 }
