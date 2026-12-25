@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 21:06:07",
+  "updated_at": "2026-12-25 21:06:09",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
+  "state": "error",
   "message": "Console error (1): Failed to load resource: the server responded with a status of 404 (Not Found)",
   "extra": {}
 }
