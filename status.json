@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 21:45:43",
+  "updated_at": "2026-12-25 21:45:45",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
+  "state": "error",
   "message": "Stream audio tidak ditemukan di video.",
   "extra": {}
 }
