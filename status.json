@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:29:52",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Stream audio tidak ditemukan di video.; [V20] Core builder karakter 2D-in-3D buildCharacter hilang.; [V20] Core animator keyframe animateCharacter hilang.; [V20] Fungsi kamera 360° bebas window.getCameraAt hilang.",
+  "updated_at": "2026-12-25 20:30:11",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Riset sub-niche, tren US & ide viral YouTube...",
   "extra": {}
 }
