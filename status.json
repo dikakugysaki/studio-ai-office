@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-25 21:04:22",
+  "updated_at": "2026-12-25 21:04:38",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Benarkah Sembilan Puluh Persen Otak Kita Nganggur? #Shorts (`2026-12-25_141802_lumenstik`)\nLink: https://youtube.com/shorts/fzWEHs2_IYw (jadwal: 2026-12-26 22:00 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/fzWEHs2_IYw"
-  }
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
