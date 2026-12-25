@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-25 21:03:11",
+  "updated_at": "2026-12-25 21:03:53",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Arsip VOC Yang Sengaja Dibuang Ke Dasar Laut #Shorts (`2026-12-25_135456_lumenstik`)\nLink: https://youtube.com/shorts/eT_54u3lUs0 (jadwal: 2026-12-26 18:45 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/eT_54u3lUs0"
-  }
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
