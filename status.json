@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-25 19:15:26",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "working",
-  "message": "Antrean render laptop penuh (10/10). Menunggu laptop menyelesaikan sebagian job...",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Stream audio tidak ditemukan di video.",
   "extra": {}
 }
