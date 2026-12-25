@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-26 05:27:28",
+  "updated_at": "2026-12-26 05:27:32",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Kenapa Peta Tahun 1513 Ini Bisa Sangat Akurat? #Shorts (`2026-12-25_215009_lumenstik`)\nLink: https://youtube.com/shorts/__vCdAbCpSk (jadwal: 2026-12-27 18:45 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/__vCdAbCpSk"
+  }
 }
