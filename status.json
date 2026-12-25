@@ -1,33 +1,8 @@
 {
-  "updated_at": "2026-12-25 12:58:01",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Laptop melaporkan error render: Error init JS/3D pada frame 0: updateCharacters: TypeError: Cannot read properties of undefined (reading 'set') ; updateCharacters: TypeError: Cannot read properties of undefined (reading 'set') ; updateCharacters: TypeError: Cannot read properties of undefined (reading 'set')",
-  "extra": {
-    "prebuild": {
-      "running": true,
-      "ready": false,
-      "job_id": "2026-12-25_125634_claytwist",
-      "title": "How Rent-To-Own Transactions Really Work",
-      "step": 2,
-      "step_name": "Nadia Naskah",
-      "state": "working",
-      "summary": "Menyusun naskah...",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "How Rent-To-Own Transactions Really Work"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "working",
-          "summary": "Menyusun naskah..."
-        }
-      },
-      "tts_fallback": false,
-      "error": ""
-    }
-  }
+  "updated_at": "2026-12-25 13:10:04",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: 'dict' object has no attribute 'lower'",
+  "extra": {}
 }
