@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 01:50:05",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2026-12-26 01:55:49",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
   "state": "working",
-  "message": "Menyusun blueprint dunia 3D cerah, prop diegetik & shot POV (V20.0)...",
+  "message": "Antrean render laptop penuh (10/10). Menunggu laptop menyelesaikan sebagian job...",
   "extra": {}
 }
