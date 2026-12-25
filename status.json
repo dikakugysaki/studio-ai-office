@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-25 09:29:57",
+  "updated_at": "2026-12-25 10:00:00",
   "active_agent": 4,
   "agent_name": "Dito Animator",
   "state": "working",
   "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 4 set 3D, kostum & koreografi...",
-  "extra": {}
+  "extra": {
+    "prebuild": {
+      "running": false,
+      "ready": true,
+      "job_id": "2026-12-25_093000_lumenstik",
+      "title": "Kenapa Daerah Ini Bernama 'Banyuwangi'?",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Kenapa Daerah Ini Bernama 'Banyuwangi'?"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (183 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 72.9s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
+        }
+      },
+      "tts_fallback": true,
+      "error": ""
+    }
+  }
 }
