@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:41:40",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
+  "updated_at": "2026-12-25 20:41:49",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: Audit V20.0 animation.html belum lolos: [V20] Terdeteksi PMREMGenerator. (File \"C:\\data\\animasi\\Studio.py\", line 9197, in agent_4_animator)",
   "extra": {}
 }
