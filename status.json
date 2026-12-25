@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 23:48:10",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Frame 14.5s terlalu datar/polos (stddev=10.2, mean=222.5).",
+  "updated_at": "2026-12-25 23:50:16",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Riset sub-niche, tren ID & ide viral YouTube...",
   "extra": {}
 }
