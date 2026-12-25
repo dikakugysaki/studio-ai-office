@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:29:40",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "working",
-  "message": "Antrean render laptop penuh (10/10). Menunggu laptop menyelesaikan sebagian job...",
+  "updated_at": "2026-12-25 20:29:51",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Stream audio tidak ditemukan di video.; [V20] Core builder karakter 2D-in-3D buildCharacter hilang.; [V20] Core animator keyframe animateCharacter hilang.; [V20] Fungsi kamera 360° bebas window.getCameraAt hilang.",
   "extra": {}
 }
