@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 19:26:08",
-  "active_agent": 7,
-  "agent_name": "Sari SEO",
+  "updated_at": "2026-12-25 19:26:14",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
   "state": "working",
-  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
+  "message": "Antrean render laptop penuh (10/10). Menunggu laptop menyelesaikan sebagian job...",
   "extra": {}
 }
