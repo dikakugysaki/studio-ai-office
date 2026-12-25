@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 21:24:20",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Scene Director V20.0 (Spike-Effect): membangun 1 set 3D, koreografi keyframe & 25 shot POV...",
+  "updated_at": "2026-12-25 21:24:23",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Console error (2): Failed to load resource: the server responded with a status of 404 (Not Found)",
   "extra": {}
 }
