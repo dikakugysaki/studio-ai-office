@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 13:35:26",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "error",
-  "message": "Pipeline error: 'dict' object has no attribute 'lower'",
+  "updated_at": "2026-12-25 13:39:21",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 1 set 3D, kostum & koreografi...",
   "extra": {}
 }
