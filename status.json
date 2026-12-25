@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 19:15:42",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "error",
-  "message": "Stream audio tidak ditemukan di video.",
+  "updated_at": "2026-12-25 19:16:01",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Kenapa Fasilitas Stasiun Kereta Dibu",
   "extra": {}
 }
