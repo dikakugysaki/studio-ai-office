@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-26 05:37:11",
+  "updated_at": "2026-12-26 05:37:48",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: He buttered his phone after 48 hours awake #Shorts (`2026-12-26_014607_claytwist`)\nLink: https://youtube.com/shorts/VEqwrEbVc2Q (jadwal: 2026-12-27 15:30 ET (28/12 03:30 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/VEqwrEbVc2Q"
-  }
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
