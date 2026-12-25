@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:41:54",
+  "updated_at": "2026-12-25 20:41:56",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "qa_fail",
+  "state": "error",
   "message": "[V20] Core builder karakter 2D-in-3D buildCharacter hilang.; [V20] Core animator keyframe animateCharacter hilang.; [V20] Fungsi kamera 360° bebas window.getCameraAt hilang.",
   "extra": {}
 }
