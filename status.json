@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 13:55:10",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-25 13:58:13",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Dokumen VOC yang Sengaja Disembunyik",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {}
 }
