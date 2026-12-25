@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 07:49:12",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Tahap 3/3: menyusun shot kamera per kalimat...",
+  "updated_at": "2026-12-25 08:19:19",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "error",
+  "message": "Render gagal: Timeout menunggu hasil render laptop untuk 2026-12-25_060732_claytwist setelah 1804 detik. Pastikan laptop menyala, Tailscale/Syncthing terhubung, dan render_worker.py aktif.",
   "extra": {
     "prebuild": {
       "running": false,
