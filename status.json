@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 23:17:35",
+  "updated_at": "2026-12-25 23:17:52",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
+  "state": "qa_fail",
+  "message": "Console error (1): Failed to load resource: net::ERR_CONNECTION_REFUSED",
   "extra": {}
 }
