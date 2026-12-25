@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-26 05:34:03",
+  "updated_at": "2026-12-26 05:34:08",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Kok Tukang Laundry Bisa Hafal Ratusan Kaus Kaki Polos #Shorts (`2026-12-26_000208_lumenstik`)\nLink: https://youtube.com/shorts/_ho7JikNoZs (jadwal: 2026-12-28 18:45 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/_ho7JikNoZs"
+  }
 }
