@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-26 05:37:48",
+  "updated_at": "2026-12-26 05:37:52",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: When Two Political Policies Collide In Freezing Weather #Shorts (`2026-12-26_040256_claytwist`)\nLink: https://youtube.com/shorts/9a-CAmv0GOY (jadwal: 2026-12-27 18:45 ET (28/12 06:45 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/9a-CAmv0GOY"
+  }
 }
