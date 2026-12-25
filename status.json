@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 20:46:58",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Scene Director V20.0 (Spike-Effect): membangun 3 set 3D, koreografi keyframe & 22 shot POV...",
+  "updated_at": "2026-12-25 20:46:59",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "error",
+  "message": "Pipeline error: Audit V20.0 animation.html belum lolos: [V20] Terdeteksi PMREMGenerator. (File \"C:\\data\\animasi\\Studio.py\", line 9197, in agent_4_animator)",
   "extra": {}
 }
