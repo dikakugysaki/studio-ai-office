@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-25 07:13:00",
+  "updated_at": "2026-12-25 07:43:08",
   "active_agent": 4,
   "agent_name": "Dito Animator",
   "state": "working",
   "message": "Unified Scene Director v17.0 RicksClips Pro: membangun 4 set 3D, kostum & koreografi...",
-  "extra": {}
+  "extra": {
+    "prebuild": {
+      "running": false,
+      "ready": true,
+      "job_id": "2026-12-25_071303_lumenstik",
+      "title": "Alasan Trotoar Kota Dibuat Lebih Tinggi dari Jalan Raya Supaya Aman?",
+      "step": 4,
+      "step_name": "Dito Animator",
+      "state": "ready",
+      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Alasan Trotoar Kota Dibuat Lebih Tinggi dari Jalan Raya Supaya Aman?"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "8 beat (174 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 80.5s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
+          "state": "done",
+          "summary": "HTML siap render!"
+        }
+      },
+      "tts_fallback": true,
+      "error": ""
+    }
+  }
 }
