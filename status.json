@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-26 05:37:52",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: When Two Political Policies Collide In Freezing Weather #Shorts (`2026-12-26_040256_claytwist`)\nLink: https://youtube.com/shorts/9a-CAmv0GOY (jadwal: 2026-12-27 18:45 ET (28/12 06:45 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/9a-CAmv0GOY"
-  }
+  "updated_at": "2026-12-26 05:38:01",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Console error (1): Failed to load resource: net::ERR_CONNECTION_REFUSED",
+  "extra": {}
 }
