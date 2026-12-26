@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 07:43:38",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Menyusun blueprint dunia 3D cerah, prop diegetik & shot POV (V20.0)...",
+  "updated_at": "2026-12-26 07:43:49",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "qa_fail",
+  "message": "Console error (1): SceneDirectorError: npc.add is not a function",
   "extra": {}
 }
