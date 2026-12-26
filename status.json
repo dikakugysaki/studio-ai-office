@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 16:06:15",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2026-12-26 16:07:03",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
   "state": "working",
-  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {}
 }
