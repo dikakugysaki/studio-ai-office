@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-26 16:10:24",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Why Does This 600-Pound Metal Ring Balance on Empty Air? #Shorts (`2026-12-26_063537_claytwist`)\nLink: https://youtube.com/shorts/yRD9Xehk-W4 (jadwal: 2026-12-28 09:00 ET (28/12 21:00 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/yRD9Xehk-W4"
-  }
+  "updated_at": "2026-12-26 16:11:20",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "working",
+  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "extra": {}
 }
