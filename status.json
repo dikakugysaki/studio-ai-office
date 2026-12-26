@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 16:08:02",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
+  "updated_at": "2026-12-26 16:08:17",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
   "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
   "extra": {}
 }
