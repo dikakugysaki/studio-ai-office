@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 23:41:23",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2026-12-26 23:41:33",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {}
 }
