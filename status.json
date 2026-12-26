@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26 16:17:26",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2026-12-26 16:17:42",
+  "active_agent": 7,
+  "agent_name": "Sari SEO",
   "state": "working",
-  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "message": "Menyusun judul, deskripsi, tag SEO & thumbnail poster...",
   "extra": {}
 }
