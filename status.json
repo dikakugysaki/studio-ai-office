@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-27 15:53:53",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Beli Kopi Pakai Sisa Baterai HP? #Shorts (`2026-12-27_152626_html_lumenstik`)\nLink: https://youtube.com/shorts/Ryy-cKNAn10 (jadwal: 2026-12-30 09:00 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/Ryy-cKNAn10"
-  }
+  "updated_at": "2026-12-27 16:02:15",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "extra": {}
 }
