@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-27 16:21:43",
+  "updated_at": "2026-12-27 16:22:41",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: He tried to scam my 10-second espresso rule... then this happened #Shorts (`2026-12-27_160219_html_claytwist`)\nLink: https://youtube.com/shorts/Br9QL_RbcnE (jadwal: 2026-12-28 18:45 ET (29/12 06:45 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/Br9QL_RbcnE"
+  }
 }
