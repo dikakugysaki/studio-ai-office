@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-27 10:12:02",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Kenapa Bungkus Nasi Selalu Pakai Daun Pisang? #Shorts (`2026-12-25_225815_lumenstik`)\nLink: https://youtube.com/shorts/qAPurjyCAIM (jadwal: 2026-12-29 18:45 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/qAPurjyCAIM"
-  }
+  "updated_at": "2026-12-27 10:12:38",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
+  "state": "working",
+  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "extra": {}
 }
