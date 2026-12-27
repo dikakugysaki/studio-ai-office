@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-27 10:10:38",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
-  "state": "working",
-  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
-  "extra": {}
+  "updated_at": "2026-12-27 10:10:46",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
+  "state": "done",
+  "message": "Terunggah: Saat Seluruh Internet Dunia Mati, Bagaimana Nasib Kasir Ini? #Shorts (`2026-12-25_043140_lumenstik`)\nLink: https://youtube.com/shorts/abU36-rFW18 (jadwal: 2026-12-29 15:30 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/abU36-rFW18"
+  }
 }
