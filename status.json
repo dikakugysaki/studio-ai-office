@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27 15:41:18",
+  "updated_at": "2026-12-27 15:43:43",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "message": "Render frame 100% (1980 frame) — FFmpeg sedang encode MP4...",
   "extra": {}
 }
