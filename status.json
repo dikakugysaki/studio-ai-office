@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-28 00:51:27",
+  "updated_at": "2026-12-28 00:51:48",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: He Fired the Wrong Night Janitor... WRONG BADGE?! #Shorts (`2026-12-27_160807_html_claytwist`)\nLink: https://youtube.com/shorts/iSoY6NxZBf8 (jadwal: 2026-12-29 09:00 ET (29/12 21:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/iSoY6NxZBf8"
+  }
 }
