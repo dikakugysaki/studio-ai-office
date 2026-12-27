@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-28 00:50:34",
+  "updated_at": "2026-12-28 00:51:27",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: This Cafe Prices Coffee By Your Battery % #Shorts (`2026-12-27_160802_html_claytwist`)\nLink: https://youtube.com/shorts/MmBGDWqsg7c (jadwal: 2026-12-29 12:15 ET (30/12 00:15 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/MmBGDWqsg7c"
-  }
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
