@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-28 00:52:42",
+  "updated_at": "2026-12-28 00:52:48",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: He Thought He Got Free Coffee... #Shorts (`2026-12-27_160811_html_claytwist`)\nLink: https://youtube.com/shorts/9-3iCPj2NbU (jadwal: 2026-12-28 22:00 ET (29/12 10:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/9-3iCPj2NbU"
+  }
 }
