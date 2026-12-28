@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-28 08:30:02",
+  "updated_at": "2026-12-28 08:31:23",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Pantulan Cermin Ini Telat 0,4 Detik #Shorts (`2026-12-28_073605_html_lumenstik`)\nLink: https://youtube.com/shorts/jOzS_vNG--M (jadwal: 2026-12-30 12:15 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/jOzS_vNG--M"
+  }
 }
