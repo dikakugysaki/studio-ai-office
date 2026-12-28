@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-28 08:31:23",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Pantulan Cermin Ini Telat 0,4 Detik #Shorts (`2026-12-28_073605_html_lumenstik`)\nLink: https://youtube.com/shorts/jOzS_vNG--M (jadwal: 2026-12-30 12:15 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/jOzS_vNG--M"
-  }
+  "updated_at": "2026-12-28 09:01:26",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "extra": {}
 }
