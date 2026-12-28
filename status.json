@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-28 07:39:14",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Kenapa Rumah Nomor 17 Ini Bisa Hilang Tiba-Tiba? #Shorts (`2026-12-28_070222_html_lumenstik`)\nLink: https://youtube.com/shorts/PgTEvUs1YKE (jadwal: 2026-12-29 22:00 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/PgTEvUs1YKE"
-  }
+  "updated_at": "2026-12-28 08:09:19",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "working",
+  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "extra": {}
 }
