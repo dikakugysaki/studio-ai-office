@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-28 07:04:19",
+  "updated_at": "2026-12-28 07:05:24",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Where Did House Number 17 Go? #Shorts (`2026-12-28_064812_html_claytwist`)\nLink: https://youtube.com/shorts/5EEAnYiU-kY (jadwal: 2026-12-29 18:45 ET (30/12 06:45 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/5EEAnYiU-kY"
+  }
 }
