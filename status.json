@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28 08:24:47",
+  "updated_at": "2026-12-28 08:25:27",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Laptop selesai render — menunggu sinkronisasi final_short.mp4 via Syncthing...",
+  "state": "done",
+  "message": "Render laptop selesai: 55.20 MB (56529 KB) (967s)",
   "extra": {}
 }
