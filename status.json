@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-28 07:38:58",
+  "updated_at": "2026-12-28 07:39:14",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Kenapa Rumah Nomor 17 Ini Bisa Hilang Tiba-Tiba? #Shorts (`2026-12-28_070222_html_lumenstik`)\nLink: https://youtube.com/shorts/PgTEvUs1YKE (jadwal: 2026-12-29 22:00 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/PgTEvUs1YKE"
+  }
 }
