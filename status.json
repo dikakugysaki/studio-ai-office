@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-30 16:22:59",
+  "updated_at": "2026-12-30 16:23:08",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Jangan Ucapkan Selamat Pagi di Loket Kelurahan Ini Kalau Gak Mau Tutup! #Shorts (`2026-12-30_093637_lumenstik`)\nLink: https://youtube.com/shorts/x2eYfLcOdFg (jadwal: 2026-12-31 15:30 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/x2eYfLcOdFg"
+  }
 }
