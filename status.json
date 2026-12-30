@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 09:15:42",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Animasi tampak beku/statis antar-frame (diff_mean=1.28).",
+  "updated_at": "2026-12-30 09:17:37",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "Koreksi naskah 2/2: Alur",
   "extra": {}
 }
