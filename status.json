@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 09:15:33",
+  "updated_at": "2026-12-30 09:15:42",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
+  "state": "qa_fail",
+  "message": "Animasi tampak beku/statis antar-frame (diff_mean=1.28).",
   "extra": {}
 }
