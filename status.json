@@ -2,7 +2,7 @@
   "updated_at": "2026-12-30 16:11:24",
   "active_agent": 8,
   "agent_name": "Yusuf Upload",
-  "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "state": "error",
+  "message": "Upload DILEWATI (`2026-12-26_070219_lumenstik`): Baru Sadar Fungsi Rahasia di Dalam Tutup Botol? #Shorts\nAlasan: dry-run",
   "extra": {}
 }
