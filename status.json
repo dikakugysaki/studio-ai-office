@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-30 16:21:14",
+  "updated_at": "2026-12-30 16:21:24",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Why Does Accounting Shred 40 Blank Pages at 8:10 AM? #Shorts (`2026-12-30_091025_claytwist`)\nLink: https://youtube.com/shorts/ZTuJMkK_q40 (jadwal: 2026-12-30 12:15 ET (31/12 00:15 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/ZTuJMkK_q40"
+  }
 }
