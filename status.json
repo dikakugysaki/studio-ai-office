@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-30 16:26:33",
+  "updated_at": "2026-12-30 16:26:43",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: I Beat My HOA's Absurd Shadow Ban With Sidewalk Chalk #Shorts (`2026-12-30_104409_claytwist`)\nLink: https://youtube.com/shorts/kGp4fZb9H8I (jadwal: 2026-12-30 09:00 ET (30/12 21:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/kGp4fZb9H8I"
+  }
 }
