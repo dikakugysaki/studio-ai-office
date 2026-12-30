@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 16:11:30",
+  "updated_at": "2026-12-30 16:17:20",
   "active_agent": 8,
   "agent_name": "Yusuf Upload",
-  "state": "error",
-  "message": "Upload DILEWATI (`2026-12-30_110817_lumenstik`): Sisa 15 Menit Lomba Masak, Dia Malah Minta Stempel Tukang Sampah?! #Shorts\nAlasan: dry-run",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {}
 }
