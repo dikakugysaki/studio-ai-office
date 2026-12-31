@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-31 08:29:45",
+  "updated_at": "2026-12-31 08:30:00",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: The Airport Made Me Wear a Clown Nose to Work... Until I Saw Why #Shorts (`2026-12-31_073505_claytwist`)\nLink: https://youtube.com/shorts/f90ElVQ54Bw (jadwal: 2026-12-31 09:00 ET (31/12 21:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/f90ElVQ54Bw"
+  }
 }
