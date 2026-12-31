@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 05:53:23",
+  "updated_at": "2027-01-01 05:54:06",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 68.85 MB (70499 KB) (611s)",
+  "state": "working",
+  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
   "extra": {}
 }
