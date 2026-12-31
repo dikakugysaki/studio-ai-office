@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 05:31:52",
+  "updated_at": "2027-01-01 05:32:04",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: I've Been On Hold For 11 Years Because Of Grandma #Shorts (`2026-12-31_210258_claytwist`)\nLink: https://youtube.com/shorts/TAHyUCQbuqw (jadwal: 2027-01-01 09:00 ET (01/01 21:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/TAHyUCQbuqw"
+  }
 }
