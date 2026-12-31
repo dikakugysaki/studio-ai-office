@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 06:58:36",
+  "updated_at": "2027-01-01 06:58:46",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: How Rent-To-Own Transactions Really Work (`2026-12-25_125634_claytwist`)\nLink: https://youtube.com/shorts/8uhc6hrqHrw (jadwal: 2027-01-01 12:15 ET (02/01 00:15 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/8uhc6hrqHrw"
+  }
 }
