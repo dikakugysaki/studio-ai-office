@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:22:33",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2027-01-01 06:24:33",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Menulis film 3D (lumenstik-animasi-3d): 48 baris, ~52 shot...",
+  "message": "Render laptop 0% (175/3733 frame) | GPU Vulkan | ETA ~512s",
   "extra": {}
 }
