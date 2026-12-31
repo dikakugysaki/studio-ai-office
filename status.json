@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 07:07:52",
+  "updated_at": "2026-12-31 07:09:19",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Render frame 100% (5070 frame) — FFmpeg sedang encode MP4...",
+  "state": "done",
+  "message": "Render laptop selesai: 122.94 MB (125893 KB) (621s)",
   "extra": {}
 }
