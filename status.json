@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:56:44",
+  "updated_at": "2027-01-01 06:57:44",
   "active_agent": 0,
   "agent_name": "Orchestrator",
   "state": "working",
-  "message": "Antrean pending_review penuh (17/15). Producer jeda sebentar.",
+  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
   "extra": {}
 }
