@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-31 13:44:46",
+  "updated_at": "2026-12-31 13:44:56",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Tas Butut Dibelikan Tiket Kereta Sendiri, Penumpang Marah Sebelum Tahu Ini #Shorts (`2026-12-31_021856_lumenstik`)\nLink: https://youtube.com/shorts/ISmEwrJ9zcc (jadwal: 2027-01-01 09:00 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/ISmEwrJ9zcc"
+  }
 }
