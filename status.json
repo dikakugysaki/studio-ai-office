@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:06:26",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-01 06:06:42",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
   "state": "working",
-  "message": "Render laptop 80% (3167/3958 frame) | GPU Vulkan | ETA ~63s",
+  "message": "Koreksi naskah 1/2: Alur, Menarik, Akhir, Dialog, Kesan",
   "extra": {}
 }
