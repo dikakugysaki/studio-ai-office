@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-31 19:33:00",
+  "updated_at": "2026-12-31 19:33:10",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Aku Bisa Dengar Isi Hati Semua Orang, Kecuali Satu Orang Ini... #Shorts (`2026-12-31_162920_lumenstik`)\nLink: https://youtube.com/shorts/LH8Pi-YPRdA (jadwal: 2027-01-01 12:15 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/LH8Pi-YPRdA"
+  }
 }
