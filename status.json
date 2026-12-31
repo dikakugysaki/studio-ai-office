@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:08:49",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
-  "state": "working",
-  "message": "Koreksi naskah 2/2: Alur",
+  "updated_at": "2027-01-01 06:08:53",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "done",
+  "message": "Render laptop selesai: 126.61 MB (129646 KB) (532s)",
   "extra": {}
 }
