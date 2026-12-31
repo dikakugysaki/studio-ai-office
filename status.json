@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-31 19:33:10",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Aku Bisa Dengar Isi Hati Semua Orang, Kecuali Satu Orang Ini... #Shorts (`2026-12-31_162920_lumenstik`)\nLink: https://youtube.com/shorts/LH8Pi-YPRdA (jadwal: 2027-01-01 12:15 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/LH8Pi-YPRdA"
-  }
+  "updated_at": "2026-12-31 19:39:25",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Memperbaiki film 3D (1/4): shot detik 43.7 (fokus titik, jarak 2.4): tokoh 'tessa' yang sedang bi",
+  "extra": {}
 }
