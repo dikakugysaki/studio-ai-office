@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:34:13",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Celah Parkir 10 Menit yang Bikin Petugas Mati Gaya #Shorts (`2026-12-27_160158_html_lumenstik`)\nLink: https://youtube.com/shorts/mYIvG3yeNBQ (jadwal: 2027-01-02 09:00 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/mYIvG3yeNBQ"
-  }
+  "updated_at": "2027-01-01 06:34:25",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
+  "state": "working",
+  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
+  "extra": {}
 }
