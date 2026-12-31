@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 05:30:01",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 68.64 MB (70285 KB) (333s)",
+  "updated_at": "2027-01-01 05:31:28",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {}
 }
