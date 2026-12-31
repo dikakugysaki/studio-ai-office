@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 05:52:16",
+  "updated_at": "2027-01-01 05:53:23",
   "active_agent": 5,
   "agent_name": "Tama Render",
-  "state": "working",
-  "message": "Render laptop 80% (1838/2297 frame) | GPU | ETA ~19s",
+  "state": "done",
+  "message": "Render laptop selesai: 68.85 MB (70499 KB) (611s)",
   "extra": {}
 }
