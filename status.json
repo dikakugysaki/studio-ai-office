@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:28:21",
+  "updated_at": "2027-01-01 06:29:42",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 90% (3360/3733 frame) | GPU Vulkan | ETA ~28s",
+  "message": "Laptop selesai render — menunggu sinkronisasi final_short.mp4 via Syncthing...",
   "extra": {}
 }
