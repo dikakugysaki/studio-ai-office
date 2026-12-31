@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 07:04:04",
+  "updated_at": "2026-12-31 07:05:15",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 20% (1447/5070 frame) | GPU OpenGL | ETA ~218s",
+  "message": "Render laptop 50% (2535/5070 frame) | GPU OpenGL | ETA ~148s",
   "extra": {}
 }
