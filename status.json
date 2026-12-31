@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:57:44",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2027-01-01 06:58:18",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
   "state": "working",
-  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
+  "message": "[CLAYTWIST/EN] Riset sub-niche, tren US & ide viral YouTube...",
   "extra": {}
 }
