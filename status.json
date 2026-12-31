@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 07:42:12",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2026-12-31 07:44:47",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Koreksi naskah 2/2: Alur, Menarik, Akhir, Dialog",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {}
 }
