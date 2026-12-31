@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:16:21",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-01 06:17:09",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
   "state": "working",
-  "message": "Render laptop 60% (2513/4187 frame) | GPU Vulkan | ETA ~121s",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
   "extra": {}
 }
