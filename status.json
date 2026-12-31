@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:07:57",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-01 06:08:49",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
   "state": "working",
-  "message": "Render frame 100% (3958 frame) — FFmpeg sedang encode MP4...",
+  "message": "Koreksi naskah 2/2: Alur",
   "extra": {}
 }
