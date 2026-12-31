@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:06:42",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2027-01-01 06:07:57",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
   "state": "working",
-  "message": "Koreksi naskah 1/2: Alur, Menarik, Akhir, Dialog, Kesan",
+  "message": "Render frame 100% (3958 frame) — FFmpeg sedang encode MP4...",
   "extra": {}
 }
