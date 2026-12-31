@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-31 13:46:48",
+  "updated_at": "2026-12-31 13:47:19",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: He Faked 2 Kids to Skip the School Carpool Line... Then Read Rule 3.12 #Shorts (`2026-12-31_025245_claytwist`)\nLink: https://youtube.com/shorts/fvAfEKxigA0 (jadwal: 2026-12-31 12:15 ET (01/01 00:15 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/fvAfEKxigA0"
+  }
 }
