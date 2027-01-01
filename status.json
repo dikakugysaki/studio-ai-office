@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:40:33",
+  "updated_at": "2027-01-01 07:40:42",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: He Scammed a Car Wash 5 Times Until the Wax Trapped Him #Shorts (`2026-12-31_191433_claytwist`)\nLink: https://youtube.com/shorts/gfnUcsOqScs (jadwal: 2027-01-01 18:45 ET (02/01 06:45 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/gfnUcsOqScs"
+  }
 }
