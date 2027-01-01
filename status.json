@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:45:01",
+  "updated_at": "2027-01-01 07:45:10",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Tiap Aku Bohong, Lampu Rumahku Mati — Makanya Beli Lilin Sekardus #Shorts (`2026-12-31_153009_lumenstik`)\nLink: https://youtube.com/shorts/13NWvsAJybo (jadwal: 2027-01-02 18:45 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/13NWvsAJybo"
+  }
 }
