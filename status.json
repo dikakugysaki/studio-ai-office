@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 06:58:46",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: How Rent-To-Own Transactions Really Work (`2026-12-25_125634_claytwist`)\nLink: https://youtube.com/shorts/8uhc6hrqHrw (jadwal: 2027-01-01 12:15 ET (02/01 00:15 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/8uhc6hrqHrw"
-  }
+  "updated_at": "2027-01-01 07:01:48",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
+  "state": "working",
+  "message": "Menulis film 3D (claytwist-animasi-3d): 35 baris, ~27 shot...",
+  "extra": {}
 }
