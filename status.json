@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:12:35",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-01 07:13:58",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Render laptop 80% (3350/4187 frame) | GPU Vulkan | ETA ~62s",
+  "message": "Memperbaiki film 3D (1/4): shot detik 14.3 (fokus titik, jarak 3.2): tokoh 'customer' terpotong d",
   "extra": {}
 }
