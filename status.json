@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 23:49:55",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2027-01-01 23:51:37",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "[LUMENSTIK/ID] Menulis naskah: Numpang Berteduh Malah Jadi Saksi Ni",
+  "message": "Menunggu limit AI: Claude CLI: limit mingguan habis; Antigravity Claude: limit mingguan habis; Antigravity Gemini: limit mingguan habis",
   "extra": {}
 }
