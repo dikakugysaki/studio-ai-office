@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 21:52:08",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Gambar 3D berhenti saat direkam, hanya subtitle yang berjalan (selisih 0.00). Filmnya sendiri biasanya baik: kirim ulang animation.html job ini ke bot untuk dirender ulang.",
+  "updated_at": "2027-01-01 21:55:14",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Riset sub-niche, tren US & ide viral YouTube...",
   "extra": {}
 }
