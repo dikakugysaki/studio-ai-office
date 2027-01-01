@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:43:00",
+  "updated_at": "2027-01-01 07:43:09",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Our Elevator Only Moves for Casseroles... Until He Read the Fine Print #Shorts (`2026-12-31_014852_claytwist`)\nLink: https://youtube.com/shorts/b0xEHT6qDoc (jadwal: 2027-01-02 12:15 ET (03/01 00:15 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/b0xEHT6qDoc"
+  }
 }
