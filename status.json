@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:13:58",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Memperbaiki film 3D (1/4): shot detik 14.3 (fokus titik, jarak 3.2): tokoh 'customer' terpotong d",
+  "updated_at": "2027-01-01 07:15:05",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "done",
+  "message": "Render laptop selesai: 111.38 MB (114050 KB) (596s)",
   "extra": {}
 }
