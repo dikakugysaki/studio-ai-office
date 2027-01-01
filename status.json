@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:31:47",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "done",
-  "message": "Render laptop selesai: 136.14 MB (139411 KB) (690s)",
+  "updated_at": "2027-01-01 07:32:35",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "Koreksi naskah 1/2: Hook, Alur, Menarik, Akhir, Dialog, Kesan",
   "extra": {}
 }
