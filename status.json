@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 20:52:18",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Memperbaiki film 3D (2/4): shot detik 101.5 (fokus titik, jarak 3.4000000000000004): tokoh 'staf1",
+  "updated_at": "2027-01-01 20:52:26",
+  "active_agent": 5,
+  "agent_name": "Tama Render",
+  "state": "error",
+  "message": "[WinError 3] The system cannot find the path specified",
   "extra": {}
 }
