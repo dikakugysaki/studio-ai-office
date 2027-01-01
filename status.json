@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 22:08:36",
-  "active_agent": 6,
-  "agent_name": "Kiki QA",
-  "state": "qa_fail",
-  "message": "Durasi melenceng: video=101.0s vs audio=110.9s.; Stream video tidak ditemukan.; Gagal mengekstrak frame untuk audit visual Kiki QA.",
+  "updated_at": "2027-01-01 22:10:28",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "Koreksi naskah 2/2: Alur, Lucu, Menarik, Akhir, Kesan, Logika",
   "extra": {}
 }
