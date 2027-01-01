@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:29:00",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-01 07:29:12",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
   "state": "working",
-  "message": "Render frame 100% (4131 frame) — FFmpeg sedang encode MP4...",
+  "message": "[LUMENSTIK/ID] Menulis naskah: Jalan di Tempat Bareng Kakek",
   "extra": {}
 }
