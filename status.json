@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:44:20",
+  "updated_at": "2027-01-01 07:45:01",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Minta Rekam Tanpa Potong, Aib Bos Senam Malah Tayang di Proyektor! #Shorts (`2026-12-31_033313_lumenstik`)\nLink: https://youtube.com/shorts/K7ccKOhz8mk (jadwal: 2027-01-02 22:00 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/K7ccKOhz8mk"
-  }
+  "state": "working",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
