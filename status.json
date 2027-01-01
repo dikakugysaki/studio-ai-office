@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 20:52:26",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
-  "state": "error",
-  "message": "[WinError 3] The system cannot find the path specified",
+  "updated_at": "2027-01-01 20:56:20",
+  "active_agent": 1,
+  "agent_name": "Raka Riset",
+  "state": "working",
+  "message": "[CLAYTWIST/EN] Riset sub-niche, tren US & ide viral YouTube...",
   "extra": {}
 }
