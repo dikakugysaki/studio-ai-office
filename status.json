@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 21:52:01",
+  "updated_at": "2027-01-01 21:52:08",
   "active_agent": 6,
   "agent_name": "Kiki QA",
-  "state": "working",
-  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
+  "state": "qa_fail",
+  "message": "Gambar 3D berhenti saat direkam, hanya subtitle yang berjalan (selisih 0.00). Filmnya sendiri biasanya baik: kirim ulang animation.html job ini ke bot untuk dirender ulang.",
   "extra": {}
 }
