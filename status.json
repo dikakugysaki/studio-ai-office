@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:38:17",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: He Filed a Noise Complaint About Silence and Regretted It #Shorts (`2026-12-31_155144_claytwist`)\nLink: https://youtube.com/shorts/vZ_Hl1BnONY (jadwal: 2027-01-02 09:00 ET (02/01 21:00 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/vZ_Hl1BnONY"
-  }
+  "updated_at": "2027-01-01 07:38:44",
+  "active_agent": 3,
+  "agent_name": "Bima Audio",
+  "state": "working",
+  "message": "Membuat voiceover multi-speaker + meracik SFX & underscore RicksClips...",
+  "extra": {}
 }
