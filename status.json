@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:27:46",
+  "updated_at": "2027-01-01 07:29:00",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 70% (2892/4131 frame) | GPU Vulkan | ETA ~94s",
+  "message": "Render frame 100% (4131 frame) — FFmpeg sedang encode MP4...",
   "extra": {}
 }
