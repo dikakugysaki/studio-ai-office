@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:32:35",
-  "active_agent": 2,
-  "agent_name": "Nadia Naskah",
+  "updated_at": "2027-01-01 07:33:46",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
   "state": "working",
-  "message": "Koreksi naskah 1/2: Hook, Alur, Menarik, Akhir, Dialog, Kesan",
+  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
   "extra": {}
 }
