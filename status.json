@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:39:54",
+  "updated_at": "2027-01-01 07:40:03",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Trapped in the Drive-Thru 4 Minutes Before Breakfast Ends #Shorts (`2026-12-31_165118_claytwist`)\nLink: https://youtube.com/shorts/U-0vjTJQg_w (jadwal: 2027-01-01 22:00 ET (02/01 10:00 WIB))",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/U-0vjTJQg_w"
+  }
 }
