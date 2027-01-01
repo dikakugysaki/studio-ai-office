@@ -1,8 +1,10 @@
 {
-  "updated_at": "2027-01-01 07:41:38",
+  "updated_at": "2027-01-01 07:41:54",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "working",
-  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
-  "extra": {}
+  "state": "done",
+  "message": "Terunggah: Tiap Kutawar, Barangnya Mengecil… Sampai Aku Belikan Adik Bola Futsal #Shorts (`2027-01-01_060042_lumenstik`)\nLink: https://youtube.com/shorts/3Fb-40j_gLU (jadwal: 2027-01-02 15:30 WIB)",
+  "extra": {
+    "video_url": "https://youtube.com/shorts/3Fb-40j_gLU"
+  }
 }
