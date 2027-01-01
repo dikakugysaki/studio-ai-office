@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:20:14",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: My Mailbox Gets Tomorrow's Mail... Until The Yellow Card #Shorts (`2027-01-01_054227_claytwist`)\nLink: https://youtube.com/shorts/FpngBmGN4po (jadwal: 2027-01-01 15:30 ET (02/01 03:30 WIB))",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/FpngBmGN4po"
-  }
+  "updated_at": "2027-01-01 07:24:20",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
+  "state": "working",
+  "message": "Koreksi naskah 1/2: Hook, Alur, Menarik, Akhir, Dialog, Kesan",
+  "extra": {}
 }
