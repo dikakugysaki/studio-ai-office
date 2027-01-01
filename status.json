@@ -1,10 +1,8 @@
 {
-  "updated_at": "2027-01-01 07:19:25",
+  "updated_at": "2027-01-01 07:20:05",
   "active_agent": 9,
   "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Tiap Simpan Kayu Buangan, Besoknya Jadi Perabot Mewah? Asalnya Bikin Terharu #Shorts (`2027-01-01_050305_lumenstik`)\nLink: https://youtube.com/shorts/ATYvpqIAVOQ (jadwal: 2027-01-02 12:15 WIB)",
-  "extra": {
-    "video_url": "https://youtube.com/shorts/ATYvpqIAVOQ"
-  }
+  "state": "working",
+  "message": "[CLAYTWIST] Menganalisis performa channel untuk topik berikutnya...",
+  "extra": {}
 }
