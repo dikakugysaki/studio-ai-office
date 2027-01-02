@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02 07:46:27",
-  "active_agent": 0,
-  "agent_name": "Orchestrator",
+  "updated_at": "2027-01-02 07:46:35",
+  "active_agent": 4,
+  "agent_name": "Dito Animator",
   "state": "working",
-  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
+  "message": "Menulis film 3D (lumenstik-animasi-3d): 43 baris, ~50 shot...",
   "extra": {}
 }
