@@ -1,10 +1,11 @@
 {
-  "updated_at": "2027-01-02 08:12:11",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
-  "state": "working",
-  "message": "Menulis film 3D (lumenstik-animasi-3d): 43 baris, ~51 shot...",
+  "updated_at": "2027-01-02 08:12:23",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
+  "state": "done",
+  "message": "Terunggah: Warung Sebelah Selalu Tahu Harga Baruku Duluan, Siapa Pembocornya? #Shorts (`2027-01-01_223516_lumenstik`)\nLink: https://youtube.com/shorts/YI8_y1TOYfM (jadwal: 2027-01-03 09:00 WIB)",
   "extra": {
+    "video_url": "https://youtube.com/shorts/YI8_y1TOYfM",
     "prebuild": {
       "running": true,
       "ready": false,
