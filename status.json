@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02 08:15:05",
-  "active_agent": 8,
-  "agent_name": "Yusuf Upload",
+  "updated_at": "2027-01-02 08:16:05",
+  "active_agent": 9,
+  "agent_name": "Alya Analis",
   "state": "working",
-  "message": "Mengunggah video ke YouTube Shorts...",
+  "message": "[LUMENSTIK] Menganalisis performa channel untuk topik berikutnya...",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2027-01-02_075457_lumenstik",
       "title": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan",
-      "step": 3,
-      "step_name": "Bima Audio",
+      "step": 4,
+      "step_name": "Dito Animator",
       "state": "working",
-      "summary": "Membuat voice.mp3...",
+      "summary": "Merakit animation.html 3D...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -27,11 +27,16 @@
         },
         "3": {
           "name": "Bima Audio",
+          "state": "done",
+          "summary": "voice.mp3 128.9s (⚠️ FALLBACK EDGE)"
+        },
+        "4": {
+          "name": "Dito Animator",
           "state": "working",
-          "summary": "Membuat voice.mp3..."
+          "summary": "Merakit animation.html 3D..."
         }
       },
-      "tts_fallback": false,
+      "tts_fallback": true,
       "error": ""
     }
   }
