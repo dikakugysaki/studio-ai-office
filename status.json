@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 08:02:11",
+  "updated_at": "2027-01-02 08:03:42",
   "active_agent": 5,
   "agent_name": "Tama Render",
   "state": "working",
-  "message": "Render laptop 40% (1562/3903 frame) | GPU Vulkan | ETA ~303s",
+  "message": "Render laptop 60% (2342/3903 frame) | GPU Vulkan | ETA ~194s",
   "extra": {
     "prebuild": {
       "running": true,
