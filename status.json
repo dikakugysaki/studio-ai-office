@@ -1,20 +1,31 @@
 {
-  "updated_at": "2027-01-02 07:54:57",
-  "active_agent": 5,
-  "agent_name": "Tama Render",
+  "updated_at": "2027-01-02 07:56:58",
+  "active_agent": 2,
+  "agent_name": "Nadia Naskah",
   "state": "working",
-  "message": "Merender frame-by-frame 24fps (anti patah-patah)...",
+  "message": "Koreksi naskah 2/2: Hook, Alur, Lucu, Menarik, Akhir, Logika",
   "extra": {
     "prebuild": {
       "running": true,
       "ready": false,
-      "job_id": "",
-      "title": "",
-      "step": 0,
-      "step_name": "",
+      "job_id": "2027-01-02_075457_lumenstik",
+      "title": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan",
+      "step": 2,
+      "step_name": "Nadia Naskah",
       "state": "working",
-      "summary": "Mulai saat render 2027-01-01_234902_lumenstik...",
-      "steps": {},
+      "summary": "Menyusun naskah...",
+      "steps": {
+        "1": {
+          "name": "Raka Riset",
+          "state": "done",
+          "summary": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan"
+        },
+        "2": {
+          "name": "Nadia Naskah",
+          "state": "working",
+          "summary": "Menyusun naskah..."
+        }
+      },
       "tts_fallback": false,
       "error": ""
     }
