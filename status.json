@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02 09:11:40",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2027-01-02 09:22:31",
+  "active_agent": 6,
+  "agent_name": "Kiki QA",
   "state": "working",
-  "message": "Memperbaiki film 3D (1/4): shot detik 54.4 (fokus titik, jarak 2.7571264634839756): tokoh 'aku' t",
+  "message": "Audit teknis, visual frame, dan kepatuhan Skill v15.2...",
   "extra": {}
 }
