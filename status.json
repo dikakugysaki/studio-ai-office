@@ -1,20 +1,19 @@
 {
-  "updated_at": "2027-01-02 08:12:23",
-  "active_agent": 9,
-  "agent_name": "Alya Analis",
-  "state": "done",
-  "message": "Terunggah: Warung Sebelah Selalu Tahu Harga Baruku Duluan, Siapa Pembocornya? #Shorts (`2027-01-01_223516_lumenstik`)\nLink: https://youtube.com/shorts/YI8_y1TOYfM (jadwal: 2027-01-03 09:00 WIB)",
+  "updated_at": "2027-01-02 08:15:05",
+  "active_agent": 8,
+  "agent_name": "Yusuf Upload",
+  "state": "working",
+  "message": "Mengunggah video ke YouTube Shorts...",
   "extra": {
-    "video_url": "https://youtube.com/shorts/YI8_y1TOYfM",
     "prebuild": {
       "running": true,
       "ready": false,
       "job_id": "2027-01-02_075457_lumenstik",
       "title": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan",
-      "step": 2,
-      "step_name": "Nadia Naskah",
+      "step": 3,
+      "step_name": "Bima Audio",
       "state": "working",
-      "summary": "Menyusun naskah...",
+      "summary": "Membuat voice.mp3...",
       "steps": {
         "1": {
           "name": "Raka Riset",
@@ -23,8 +22,13 @@
         },
         "2": {
           "name": "Nadia Naskah",
+          "state": "done",
+          "summary": "21 beat (305 kata)"
+        },
+        "3": {
+          "name": "Bima Audio",
           "state": "working",
-          "summary": "Menyusun naskah..."
+          "summary": "Membuat voice.mp3..."
         }
       },
       "tts_fallback": false,
