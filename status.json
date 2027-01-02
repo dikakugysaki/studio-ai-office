@@ -1,43 +1,8 @@
 {
-  "updated_at": "2027-01-02 09:03:54",
+  "updated_at": "2027-01-02 09:08:58",
   "active_agent": 4,
   "agent_name": "Dito Animator",
-  "state": "error",
-  "message": "Animasi gagal: film.js masih error setelah 4 perbaikan: KESALAHAN FILM:\nTypeError: Cannot read properties of undefined (reading '0')\n    at Tokoh.sikapMuat (file:///C:/data/animasi/jobs/2027-01-02_074700_lumenstik/film/film.html:1647:315)\n    at Tokoh.siapPegas (file:///C:/data/animasi/jobs/2027-01-02_074700_lumen",
-  "extra": {
-    "prebuild": {
-      "running": false,
-      "ready": true,
-      "job_id": "2027-01-02_075457_lumenstik",
-      "title": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan",
-      "step": 4,
-      "step_name": "Dito Animator",
-      "state": "ready",
-      "summary": "SIAP RENDER (langsung masuk Tama Render!)",
-      "steps": {
-        "1": {
-          "name": "Raka Riset",
-          "state": "done",
-          "summary": "Gerbang Tertutup Panggung 17-an, Malah Panen Cuan"
-        },
-        "2": {
-          "name": "Nadia Naskah",
-          "state": "done",
-          "summary": "21 beat (305 kata)"
-        },
-        "3": {
-          "name": "Bima Audio",
-          "state": "done",
-          "summary": "voice.mp3 128.9s (⚠️ FALLBACK EDGE)"
-        },
-        "4": {
-          "name": "Dito Animator",
-          "state": "done",
-          "summary": "HTML siap render!"
-        }
-      },
-      "tts_fallback": true,
-      "error": ""
-    }
-  }
+  "state": "working",
+  "message": "Menulis film 3D (lumenstik-animasi-3d): 42 baris, ~49 shot...",
+  "extra": {}
 }
