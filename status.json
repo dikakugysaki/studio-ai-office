@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02 12:42:03",
-  "active_agent": 4,
-  "agent_name": "Dito Animator",
+  "updated_at": "2027-01-02 12:44:36",
+  "active_agent": 0,
+  "agent_name": "Orchestrator",
   "state": "working",
-  "message": "Memperbaiki film 3D (2/4): shot detik 2.0 (fokus titik, jarak 1.963263158833932): tokoh 'aku' yan",
+  "message": "Antrean pending_review penuh (15/15). Producer jeda sebentar.",
   "extra": {}
 }
